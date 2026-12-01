@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>프렌즈스크린 오리점 테이블 오더 — 서비스 소개</title>
+<meta name="description" content="프렌즈스크린 오리점 매장 안에서 태블릿으로 주문하고 휴대폰 QR로 결제하는 테이블 오더 서비스 안내">
+<style>
+:root{--g:#1f6f4a;--g2:#e8f3ec;--ink:#1c2420;--mut:#5d6a63;--line:#dfe6e2;--need:#fff1b8}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;color:var(--ink);background:#f6f8f7;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{background:var(--g);color:#fff;padding:44px 0 36px}
+header h1{margin:0 0 8px;font-size:26px;line-height:1.3}
+header p{margin:0;opacity:.92}
+section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 20px;margin:16px 0}
+h2{margin:0 0 12px;font-size:19px}
+h3{margin:18px 0 6px;font-size:16px}
+h4{margin:14px 0 2px;font-size:15px;color:var(--g)}
+ol.steps{padding-left:0;list-style:none;margin:0;counter-reset:s}
+ol.steps li{counter-increment:s;display:flex;gap:12px;margin:12px 0}
+ol.steps li:before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;background:var(--g);color:#fff;text-align:center;line-height:28px;font-weight:700;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:9px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{width:34%;color:var(--mut);font-weight:600}
+.menu td:last-child{text-align:right;white-space:nowrap;font-weight:600;padding-left:12px}
+.menu h3{background:var(--g2);padding:6px 10px;border-radius:8px}
+.menu .desc{display:block;font-size:13px;color:var(--mut);line-height:1.5;margin-top:2px}
+.menu .opt{font-size:12.5px;color:var(--g);font-weight:400;margin-left:4px}
+.note{background:var(--g2);border-radius:10px;padding:12px 14px;font-size:14.5px;color:#26443a}
+.need{background:var(--need);padding:0 4px;border-radius:4px}
+footer{padding:22px 0 40px;color:var(--mut);font-size:13.5px}
+a{color:var(--g)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>프렌즈스크린 오리점<br>테이블 오더</h1>
+<p>매장 안 태블릿으로 주문하고, 내 휴대폰으로 QR 결제하는 주문 서비스입니다.</p>
+</div></header>
+
+<div class="wrap">
+
+<section id="about">
+<h2>서비스 소개</h2>
+<p>프렌즈스크린 오리점은 스크린골프 룸마다 놓인 태블릿으로 분식·음료·식사 메뉴를 주문할 수 있는 <b>테이블 오더</b>를 운영합니다. 직원을 부르지 않아도 메뉴를 고르고, 주문 내용을 확인한 뒤 바로 결제할 수 있습니다. 주문은 카운터 직원에게 즉시 전달되어 준비됩니다.</p>
+<p class="note">이 서비스는 <b>매장 안에서 이용하는 현장 주문</b> 서비스입니다. 골프 이용 요금은 이 서비스로 결제되지 않으며 카운터에서 별도로 받습니다.</p>
+</section>
+
+<section id="how">
+<h2>이용 방법</h2>
+<ol class="steps">
+<li><div><b>메뉴 고르기</b><br>룸의 태블릿에서 메뉴와 옵션을 고르고 장바구니에 담습니다. 금액은 메뉴 가격으로 자동 계산됩니다.</div></li>
+<li><div><b>주문 확인 · 결제 선택</b><br>주문 내용을 확인하고 “QR 결제하고 주문하기”를 누르면 화면에 QR 코드가 나타납니다.</div></li>
+<li><div><b>휴대폰으로 결제</b><br>휴대폰 카메라로 QR을 읽으면 토스페이먼츠 결제창이 열립니다. 카드 정보를 입력해 결제합니다. 회원가입은 필요 없습니다.</div></li>
+<li><div><b>주문 접수 · 수령</b><br>결제가 끝나면 주문이 카운터로 전달되고, 직원이 확인해 준비합니다. 진행 상황은 태블릿 화면에 표시되며, 준비가 끝나면 주문하신 분이 카운터에서 직접 받아 가시면 됩니다.</div></li>
+</ol>
+</section>
+
+<section id="menu" class="menu">
+<h2>메뉴와 가격</h2>
+<p class="note">표시된 가격이 결제 금액이며 부가세가 포함되어 있습니다. 메뉴와 가격은 매장 사정에 따라 바뀔 수 있으며, 주문 화면의 가격이 기준입니다.</p>
+<h3>분식</h3>
+<table><tr><td>김치볶음밥+떡볶이 세트<span class="desc">떡볶이와 김치볶음밥의 매콤함의 조화 완벽한 든든한 끼 세트</span></td><td>12,900원</td></tr><tr><td>토마토비프 마녀스프<span class="desc">소고기, 블랙페퍼, 각종 신선한 야채로 우려낸 매콤한 고단백, 저지방 시그니처 마녀스프</span></td><td>7,000원</td></tr><tr><td>체다치즈 듬뿍 에그인헬<span class="desc">진하게 끓인 토마토 스튜에 계란을 부드럽게 담아 체다치즈를 듬뿍 더한 에그인헬</span></td><td>9,900원</td></tr><tr><td>체다치즈듬뿍떡볶이<span class="desc">호로록 밀떡 떡볶이~ 체다치즈 듬뿍~ 식어도 전자레인지 1분이면 OK</span></td><td>6,000원</td></tr><tr><td>체다치즈 듬뿍 계란볶이<span class="desc">쫄깃한 떡 대신 통통한 계란을 가득 넣어 만든 색다른 계란볶이</span></td><td>6,900원</td></tr><tr><td>김치볶음밥<span class="desc">계란후라이와 바삭바삭 어니언후레이크를 얹은~ 고소하고 담백한 김치볶음밥</span></td><td>6,900원</td></tr><tr><td>목살김치볶음밥<span class="desc">바로 구운 고소~한 목살과 계란후라이, 어니언후레이크와의 잊을 수 없는 목살김치볶음밥</span></td><td>9,900원</td></tr><tr><td>카야버터토스트<span class="desc">끊을 수 없는 중독성, 동남아의 커스타드 카야버터토스트</span></td><td>4,900원</td></tr><tr><td>누텔라버터토스트<span class="desc">끊을 수 없는 중독성, 초코계의 에르메스 누텔라버터토스트</span></td><td>4,900원</td></tr><tr><td>햄치즈에그토스트<span class="desc">바삭한 식빵에, 보들보들 고소한 에그마요, 짭쪼름한 햄과 체다치즈의 조합 햄치즈에그토스트</span></td><td>6,900원</td></tr><tr><td>그래놀라그릭요거트<span class="desc">48시간의 기다림. 꾸덕꾸덕 플레인 그릭요거트와, 그래놀라 가득</span></td><td>7,500원</td></tr><tr><td>망고그래놀라그릭요거트<span class="desc">망고, 그래놀라와 48시간에 걸쳐 만들어진 꾸덕꾸덕 수제 그릭요거트</span></td><td>8,500원</td></tr><tr><td>블루베리바나나그릭요거트<span class="desc">블루베리, 바나나, 그래놀라와 48시간에 걸쳐 만들어진 꾸덕꾸덕 수제 그릭요거트</span></td><td>8,500원</td></tr><tr><td>과일꾸덕그릭요거트<span class="desc">망고, 믹스베리, 블루베리, 그래놀라가 듬뿍 꾸덕꾸덕한 그릭요거트</span></td><td>8,500원</td></tr><tr><td>(한강라면!!)신라면</td><td>4,500원</td></tr><tr><td>(한강라면!!)안성탕면</td><td>4,500원</td></tr><tr><td>날계란 추가!!</td><td>1,000원</td></tr><tr><td>햇반</td><td>2,500원</td></tr></table>
+<h3>음료</h3>
+<h4>커피</h4><table><tr><td>아메리카노 <span class="opt">(온도: 아이스/핫)</span><span class="desc">본사자체 로스팅 최상급 원두로 내린 프리미엄 아메리카노</span></td><td>3,800원</td></tr><tr><td>헤이즐넛아메리카노 <span class="opt">(온도: 아이스/핫)</span><span class="desc">향긋한 헤이즐넛 시럽을 가미한 고소하고 달콤한 아메리카노</span></td><td>4,000원</td></tr><tr><td>아샷추<span class="desc">달콤한 복숭아아이스티와 샐러리아 프리미엄 원두의 고소하고 부드러운 향 아샷추</span></td><td>4,300원</td></tr><tr><td>꿀아메리카노 <span class="opt">(온도: 아이스/핫)</span><span class="desc">부드러운 에스프레소에 아카시아 꿀을 블렌딩한 꿀아메리카노</span></td><td>4,300원</td></tr><tr><td>카페라떼 <span class="opt">(온도: 아이스/핫)</span><span class="desc">프리미엄 원두의 향과 고소한 우유 본연의 맛을 제대로 살린 카페라떼</span></td><td>4,200원</td></tr><tr><td>바나나카페라떼 <span class="opt">(온도: 아이스/핫)</span><span class="desc">달콤한 바나나우유에 더해진 풍미가득한 에스프레소</span></td><td>4,500원</td></tr><tr><td>바닐라라떼 <span class="opt">(온도: 아이스/핫)</span><span class="desc">바닐라빈이 그대로 들어간 부드럽고 달콤한 바닐라라떼</span></td><td>4,500원</td></tr><tr><td>헤이즐넛라떼 <span class="opt">(온도: 아이스/핫)</span><span class="desc">향긋한 헤이즐넛 시럽이 들어간 부드럽고 고소한 라떼</span></td><td>4,500원</td></tr><tr><td>카라멜마끼아또 <span class="opt">(온도: 아이스/핫)</span><span class="desc">에스프레소, 우유, 카라멜이 어우러진 달콤한 커피</span></td><td>4,500원</td></tr><tr><td>헤이즐넛카페모카 <span class="opt">(온도: 아이스/핫)</span><span class="desc">달콤한 초코와 향긋한 헤이즐넛이 들어가 달콤 쌉싸름한 맛이 조화를 이루는 음료</span></td><td>4,500원</td></tr><tr><td>카페모카 <span class="opt">(온도: 아이스/핫)</span><span class="desc">입 안에서 가득 퍼지는 다크초코의 향이 매력적인 커피</span></td><td>4,500원</td></tr><tr><td>원조다방커피 <span class="opt">(온도: 아이스/핫)</span><span class="desc">어릴 적 엄마 아빠가 마시던 추억의 원조다방커피</span></td><td>4,900원</td></tr><tr><td>키토방탄커피 <span class="opt">(온도: 아이스/핫)</span><span class="desc">MCT오일을 더한 담백한 방탄커피</span></td><td>4,900원</td></tr><tr><td>돌체라떼 <span class="opt">(온도: 아이스/핫)</span><span class="desc">달콤한 연유와 우유, 프리미엄 원두로 맛을 낸 부드럽고 달콤한 돌체라떼</span></td><td>5,000원</td></tr></table>
+<h4>라떼·티</h4><table><tr><td>초코라떼<span class="desc">나른한 오후를 깨우는 달콤한 초코라떼 한 잔</span></td><td>4,200원</td></tr><tr><td>밀크티라떼<span class="desc">엄선한 얼그레이로 만든 깊은 풍미를 자랑하는 밀크티라떼</span></td><td>4,200원</td></tr><tr><td>녹차라떼<span class="desc">차별화된 샐러리아만의 향긋한 특제 녹차와 부드러운 우유의 만남</span></td><td>4,800원</td></tr><tr><td>추억의미숫가루<span class="desc">다섯 가지 곡물이 들어가 진한 맛을 자랑하는 고소하고 달달한 미숫가루</span></td><td>4,800원</td></tr><tr><td>흑당라떼<span class="desc">홍차의 향긋함에 진한 달콤한을 더한 흑당밀크티</span></td><td>5,000원</td></tr></table>
+<h4>스무디</h4><table><tr><td>딸기스무디<span class="desc">딸기를 아끼지 않고 가득 넣어 꾸덕꾸덕한 스무디</span></td><td>4,500원</td></tr><tr><td>망고스무디<span class="desc">망고를 아끼지 않고 가득 넣어 꾸덕꾸덕한 스무디</span></td><td>4,500원</td></tr><tr><td>딸기요거트스무디<span class="desc">비타민에 유산균까지 챙길 수 있는 꾸떡꾸덕한 딸기요거트스무디</span></td><td>5,200원</td></tr><tr><td>망고요거트스무디<span class="desc">비타민에 유산균까지 챙길 수 있는 꾸떡꾸덕한 망고요거트스무디</span></td><td>5,200원</td></tr><tr><td>플레인요거트스무디<span class="desc">유산균 가득 꾸덕꾸덕한 플레인요거트스무디</span></td><td>5,200원</td></tr></table>
+<h4>에이드·콤부차</h4><table><tr><td>딸기에이드<span class="desc">봄의 향기가 그리울 땐, 새콤달콤 청량한 딸기에이드</span></td><td>5,500원</td></tr><tr><td>레몬에이드<span class="desc">비타 가득 새콤달콤 청량한 레몬에이드</span></td><td>5,500원</td></tr><tr><td>자몽에이드<span class="desc">한 번 마시면 다시 찾게 된다는 달콤쌉쌀 자몽에이드</span></td><td>5,500원</td></tr><tr><td>제로 칼로리 콤부차 레몬<span class="desc">효모 발효로 완성한 청량한 콤부차 레몬</span></td><td>3,800원</td></tr><tr><td>제로 칼로리 콤부차 히비스커스<span class="desc">효모 발효로 완성한 청량한 콤부차 히비스커스</span></td><td>3,800원</td></tr><tr><td>제로 칼로리 콤부차 샤인머스켓<span class="desc">효모 발효로 완성한 청량한 콤부차 샤인머스켓</span></td><td>3,800원</td></tr><tr><td>제로 칼로리 콤부차 복숭아<span class="desc">효모 발효로 완성한 청량한 콤부차 복숭아</span></td><td>3,800원</td></tr></table>
+<h4>주스</h4><table><tr><td>딸기주스<span class="desc">비타민 팡팡// 봄날의 향기를 느낄 수 있는 딸기주스</span></td><td>6,000원</td></tr><tr><td>딸기 바나나 주스<span class="desc">상큼한 딸기와 부드럽고 달콤한 바나나가 만나 새콤달콤한 주스</span></td><td>6,000원</td></tr><tr><td>망고주스<span class="desc">비타민 팡팡// 달콤한 망고주스</span></td><td>6,000원</td></tr><tr><td>생과일토마토주스<span class="desc">가볍고 깔끔한 토마토주스</span></td><td>6,000원</td></tr><tr><td>아보카도바나나주스<span class="desc">슈퍼푸드 아보카도와 식이섬유가 풍부한 바나나로 만든 식사 대용으로 좋은 쉐이크</span></td><td>7,000원</td></tr><tr><td>바나나라떼<span class="desc">바나나를 통째로 갈아만든 달콤한 바나나 주스</span></td><td>4,000원</td></tr></table>
+<h3>샐러리아</h3>
+<h4>샐러드</h4><table><tr><td>풀드포크 타코샐러드<span class="desc">부드러운 풀드포크와 과카몰리, 피코데가요를 풍성하게 즐기는 타코 샐러드</span></td><td>12,900원</td></tr><tr><td>스파이시 쉬림프 타코샐러드<span class="desc">탱글하고 매콤한 쉬림프에 과카몰리와 피코데가요를 곁들인 타코 샐러드</span></td><td>12,900원</td></tr><tr><td>풀드치킨 타코샐러드<span class="desc">담백한 풀드치킨에 과카몰리와 피코데가요를 풍성하게 곁들인 타코 샐러드</span></td><td>12,500원</td></tr><tr><td>치킨크랜베리 샐러드<span class="desc">부드러운 닭가슴살에 크랜베리와 호두, 신선한 채소를 더한 든든한 한 끼</span></td><td>8,900원</td></tr><tr><td>게살와사비샐러드<span class="desc">톡쏘는 와사비와 꼬들꼬들 싱싱한 게살의 조화, 가볍고 깔끔한 한끼를 책임질 게살와사비샐러드</span></td><td>8,500원</td></tr><tr><td>단호박샐러드<span class="desc">달콤한 단호박 한가득. 기분 좋아지는 달콤달콤 단호박, 가볍고 깔끔한 한끼 단호박샐러드</span></td><td>8,500원</td></tr><tr><td>스팀닭가슴살샐러드<span class="desc">단백질 빵빵 다이어트에 정석 닭가슴살 한가득, 닭가슴살 샐러드</span></td><td>8,900원</td></tr><tr><td>매콤닭가슴살샐러드<span class="desc">단백질 빵빵 다이어트에 정석 매콤 닭가슴살 한가득, 매콤 닭가슴살 샐러드</span></td><td>8,900원</td></tr><tr><td>리코타치즈샐러드<span class="desc">샐러리아의 특제 리코타치즈. 깔끔하고 고소한 리코타치즈 샐러드</span></td><td>8,900원</td></tr></table>
+<h4>샌드위치</h4><table><tr><td>BLT 샌드위치<span class="desc">짭짤한 베이컨에 구운 양파와 치즈, 신선한 채소가 어우러진 풍성한 한 끼</span></td><td>6,500원</td></tr><tr><td>치킨 크랜베리 샌드위치<span class="desc">부드러운 닭가슴살에 크랜베리와 호두, 리코타치즈와 신선한 채소를 더한 샌드위치</span></td><td>6,900원</td></tr><tr><td>온리에그마요샌드위치<span class="desc">단백질폭탄 샐러리아 만의 특제 소스로 만든 에그마요듬뿍 샌드위치</span></td><td>5,900원</td></tr><tr><td>온리리코타샌드위치<span class="desc">리코타치즈가 듬뿍 들어간 샌드위치</span></td><td>6,900원</td></tr><tr><td>햄치즈샌드위치<span class="desc">짭쪼름한 햄, 깊은풍미의 체다치즈, 신선한 토마토와 양상추를 곁들인 샌드위치</span></td><td>6,900원</td></tr><tr><td>햄치즈에그샌드위치<span class="desc">고소한 에그마요, 짭쪼롬한 햄, 풍미 깊은 체다치즈의 완벽 밸런스 샌드위치</span></td><td>7,900원</td></tr><tr><td>게살와사비마요샌드위치<span class="desc">톡쏘는 특제 와사비소스와 꼬들꼬들 게살 가득한 샌드위치</span></td><td>7,500원</td></tr><tr><td>단호박샌드위치<span class="desc">달콤한 단호박과, 풍미가득 체다치즈의 단짠단짠 콜라보 단호박 가득 샌드위치</span></td><td>7,500원</td></tr><tr><td>매콤닭가슴살샌드위치<span class="desc">샐러리아만의 특제 매콤 닭가슴살 샌드위치</span></td><td>7,900원</td></tr><tr><td>단호박닭가슴살샌드위치<span class="desc">달콤한 단호박과, 담백한 스팀닭가슴살 가득 샌드위치</span></td><td>8,900원</td></tr><tr><td>리코타크랜베리샌드위치<span class="desc">고소하고 깔끔한 특제 리코타치즈 가득 샌드위치</span></td><td>8,900원</td></tr><tr><td>아보카도샌드위치<span class="desc">고소한 아보카도 풍미 가득 샌드위치</span></td><td>8,900원</td></tr><tr><td>치킨텐더샌드위치<span class="desc">열풍으로 바로 구운 치킨텐더 가득 샌드위치</span></td><td>8,900원</td></tr><tr><td>소불고기샌드위치<span class="desc">단짠단짠 소불고기 가득 샌드위치</span></td><td>9,500원</td></tr><tr><td>통통쉬림프듬뿍샌드위치<span class="desc">특제 칠리소스에 버무린 통통한 새우 가득 샌드위치</span></td><td>8,900원</td></tr><tr><td>풀드포크샌드위치<span class="desc">샐러리아 특제소스로 버무린 풀드포크와, 따끈따끈 계란 후라이가 들어간 샌드위치</span></td><td>9,500원</td></tr><tr><td>훈제연어리코타샌드위치<span class="desc">훈연가득 훈제연어, 깔끔하고 고소한 특제 리코타치즈가 가득한 샌드위치</span></td><td>10,500원</td></tr><tr><td>생연어리코타샌드위치<span class="desc">통통하고 신선한 생연어, 샐러리아 특제 양파소스가 가득 들어간 샌드위치</span></td><td>12,500원</td></tr></table>
+<h4>포케</h4><table><tr><td>수비드우삼겹포케<span class="desc">꼬들꼬들 보들보들 우삼겹을 수북히. 샐러리아만의 기술과 엄선된 수비드우삼겹포케</span></td><td>14,500원</td></tr><tr><td>부채살포케<span class="desc">특제 양념을 가미한 부채살 스테이크. 필수 아미노산 8종을 담은 부채살포케</span></td><td>15,900원</td></tr><tr><td>아보카도훈제연어포케<span class="desc">싱싱한 연어와 아보카도 한가득. 부드럽고 고소한 아보카도훈제연어포케</span></td><td>15,900원</td></tr><tr><td>생연어포케50g<span class="desc">싱싱 그 자체 통통한 생연어 가득. 오메가3가 풍부한 생연어포케</span></td><td>13,900원</td></tr></table>
+<h4>커리 덮밥</h4><table><tr><td>스팀 닭가슴살 커리 덮밥<span class="desc">깔끔하면서도 만족스러운 한 끼로, 든든하게 즐기고 싶은 날 딱 맞는 닭가슴살 커리 덮밥</span></td><td>9,400원</td></tr><tr><td>스팀 매콤 닭가슴살 커리 덮밥<span class="desc">깔끔하면서도 만족스러운 한 끼로, 든든하게 즐기고 싶은 날 딱 맞는 매콤 닭가슴살 커리 덮밥</span></td><td>9,400원</td></tr><tr><td>수비드 닭다리살 커리 덮밥<span class="desc">육즙 가득한 닭다리살의 풍미와 커리의 깊은 맛을 동시에 즐길 수 있는 닭다리살 커리 덮밥</span></td><td>9,900원</td></tr><tr><td>수비드 매콤 닭다리살 커리 덮밥<span class="desc">육즙 가득한 닭다리살의 풍미와 커리의 깊은 맛을 동시에 즐길 수 있는 매콤 닭다리살 커리 덮밥</span></td><td>9,900원</td></tr><tr><td>소불고기 커리 덮밥<span class="desc">달짝지근한 간장 베이스로 볶아낸 소불고기에 진한 커리 소스를 더한 소불고기 커리 덮밥</span></td><td>11,400원</td></tr><tr><td>수비드 우삼겹 커리 덮밥<span class="desc">얇고 부드러운 우삼겹에 진한 커리 소스가 어우러져, 한입마다 고소한 우삼겹 커리 덮밥</span></td><td>11,900원</td></tr><tr><td>수비드 통삼겹 커리 덮밥<span class="desc">든든하게 고단백 한 끼를 즐기고 싶을 때 제격인 두툼하게 구운 통삼겹 커리</span></td><td>11,900원</td></tr><tr><td>수비드 풀드포크 커리 덮밥<span class="desc">결결이 찢어진 돼지고기의 부드러운 식감과 은은한 풍미에 커리 소스가 어우러진 풀드포크 커리 덮밥</span></td><td>11,900원</td></tr></table>
+<h4>단백질 도시락</h4><table><tr><td>스팀 닭가슴살 단백질 도시락<span class="desc">식단이 필요한 날에도 부담 없이 즐길 수 있는 닭가슴살 단백질 도시락</span></td><td>8,400원</td></tr><tr><td>스팀 매콤 닭가슴살 단백질 도시락<span class="desc">단백질은 챙기고 맛도 포기할 수 없는 매콤닭가슴살 단백질 도시락</span></td><td>8,400원</td></tr><tr><td>수비드 닭다리살 단백질 도시락<span class="desc">육즙 가득한 닭다리살, 든든한 한 끼가 필요한 날 잘 어울리는 닭다리살 단백질 도시락</span></td><td>8,900원</td></tr><tr><td>수비드 매콤 닭다리살 단백질 도시락<span class="desc">육즙 가득한 닭다리살, 든든한 한 끼가 필요한 날 잘 어울리는 매콤 닭다리살 단백질 도시락</span></td><td>8,900원</td></tr><tr><td>훈제오리 단백질 도시락<span class="desc">훈연 향 가득한 훈제오리가 듬뿍, 고소하고 쫄깃하게 즐길 수 있는 훈제오리 단백질 도시락</span></td><td>9,000원</td></tr><tr><td>목살 단백질 도시락<span class="desc">고소한 풍미를 살린 목살, 단백질과 만족감을 동시에 챙길 수 있는 목살 단백질 도시락</span></td><td>9,400원</td></tr><tr><td>소불고기 단백질 도시락<span class="desc">달짝지근한 간장 베이스 매일 먹어도 질리지 않는 클래식한 소불고기 단백질 도시락</span></td><td>10,400원</td></tr><tr><td>수비드 통삼겹 단백질 도시락<span class="desc">두툼하게 구운 통삼겹, 고단백 한 끼를 제대로 즐기고 싶을 때 좋은 통삼겹 단백질 도시락</span></td><td>11,000원</td></tr><tr><td>수비드 우삼겹 단백질 도시락<span class="desc">얇고 부드러운 우삼겹, 가볍지만 만족도 높은 식사를 원할 때 좋은 우삼겹 단백질 도시락</span></td><td>11,000원</td></tr><tr><td>수비드 풀드포크 단백질 도시락<span class="desc">결결이 찢은 돼지고기의 부드러운 식감과 은은한 풍미가 어우러진 풀드포크 단백질 도시락</span></td><td>11,000원</td></tr><tr><td>부채살 단백질 도시락<span class="desc">저지방 고단백으로 깔끔하게 즐기기 좋은 부채살 단백질 도시락</span></td><td>12,400원</td></tr></table>
+</section>
+
+<section id="pay">
+<h2>결제 안내</h2>
+<table>
+<tr><th>결제 수단</th><td>신용·체크카드 (토스페이먼츠 전자결제)</td></tr>
+<tr><th>결제 시점</th><td>주문할 때 바로 결제 (선결제)</td></tr>
+<tr><th>결제 금액</th><td>선택한 메뉴 가격의 합계이며, 부가세가 포함된 금액입니다. 결제창에 표시된 금액과 실제 결제 금액은 같습니다.</td></tr>
+<tr><th>카드 정보</th><td>카드 정보는 토스페이먼츠 결제창에서만 입력되며 매장에서는 저장하지 않습니다.</td></tr>
+<tr><th>영수증</th><td>카드 매출전표는 토스페이먼츠 결제 내역에서 확인할 수 있습니다. 현금영수증·세금계산서가 필요하면 매장으로 문의해 주세요.</td></tr>
+</table>
+</section>
+
+<section id="delivery">
+<h2>배송(제공) 안내</h2>
+<table>
+<tr><th>배송 여부</th><td>택배·배달 등 배송은 하지 않습니다. 매장 안에서 이용하는 현장 주문입니다.</td></tr>
+<tr><th>제공 방법</th><td>주문하신 분이 <b>카운터에서 직접 받아 가시는</b> 방식입니다.</td></tr>
+<tr><th>준비 시간</th><td>메뉴에 따라 조리 시간이 다릅니다. 주문이 몰리면 더 걸릴 수 있으며, 진행 상황은 태블릿 화면에 표시됩니다.</td></tr>
+</table>
+</section>
+
+<section id="refund">
+<h2>취소 · 환불 정책</h2>
+<table>
+<tr><th>조리 시작 전</th><td>직원에게 요청하면 주문을 취소하고 결제 금액 <b>전액을 환불</b>합니다.</td></tr>
+<tr><th>조리 시작 후</th><td>이미 만들어진 음식은 취소·환불이 어렵습니다. 다만 매장의 실수나 음식에 문제가 있는 경우에는 교환 또는 환불해 드립니다.</td></tr>
+<tr><th>환불 방법</th><td>결제하신 카드로 승인 취소됩니다. 카드사에 따라 청구 취소까지 영업일 기준 3~7일 정도 걸릴 수 있습니다.</td></tr>
+<tr><th>결제 오류</th><td>결제 후 주문이 들어오지 않았거나 금액이 중복 결제된 경우 카운터 또는 아래 연락처로 알려 주시면 확인 후 바로 처리합니다.</td></tr>
+</table>
+</section>
+
+<section id="biz">
+<h2>사업자 정보</h2>
+<table>
+<tr><th>상호명</th><td>프렌즈 스크린 오리점&amp;샐러리아 죽전점</td></tr>
+<tr><th>대표자명</th><td>장대일</td></tr>
+<tr><th>사업자등록번호</th><td>309-22-02528</td></tr>
+<tr><th>사업장 주소</th><td>경기도 용인시 수지구 용구대로 2793, 지하1층 B03호 (죽전동, LH 청년나래家)</td></tr>
+<tr><th>대표전화번호</th><td><a href="tel:0315480933">031-548-0933</a></td></tr>
+<tr><th>이메일</th><td><a href="mailto:minamdale007@gmail.com">minamdale007@gmail.com</a></td></tr>
+<tr><th>운영 시간</th><td>오전 10시 ~ 오후 10시</td></tr>
+<tr><th>통신판매업 신고번호</th><td><span class="need">[신고 진행 중 — 발급되면 번호 입력]</span></td></tr>
+</table>
+</section>
+
+</div>
+<footer><div class="wrap">
+© 프렌즈 스크린 오리점&amp;샐러리아 죽전점 · 전자결제 서비스는 토스페이먼츠를 통해 제공됩니다.
+</div></footer>
+</body>
+</html>
