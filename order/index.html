@@ -216,7 +216,7 @@ function orderName(){const f=cart[0];return cart.length>1?`${f.name} 외 ${cart.
 function newOrderId(){return 'demo-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8)}
 $('#payBtn').onclick=async()=>{
   const key=window.TOSS_CLIENT_KEY||'';
-  if(!/^test_(ck|gck)_/.test(key)){$('#payErr').textContent='결제 설정(테스트 키)이 아직 입력되지 않았습니다.';return}
+  if(!/^test_ck_/.test(key)){$('#payErr').textContent='결제 설정(테스트 클라이언트 키 test_ck_)이 올바르지 않습니다.';return}
   if(!cart.length||total()>MAX_TOTAL)return;
   $('#payBtn').disabled=true;
   try{
