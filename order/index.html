@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>프렌즈스크린 오리점 — 메뉴 주문</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--g:#1f6f4a;--g2:#e8f3ec;--ink:#1c2420;--mut:#5d6a63;--line:#dfe6e2;--red:#c0392b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;color:var(--ink);background:#f6f8f7;line-height:1.55;padding-bottom:84px}
+.wrap{max-width:640px;margin:0 auto;padding:0 14px}
+.top{background:var(--g);color:#fff;position:sticky;top:0;z-index:20}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:52px}
+.top b{font-size:17px}
+.top a{color:#fff;font-size:13px;opacity:.9}
+.demo{background:#fff8dc;border-bottom:1px solid #ecdca0;font-size:12.5px;color:#6b5a1a;padding:7px 0}
+.tabs{display:flex;gap:6px;margin:12px 0 6px;overflow-x:auto}
+.tabs button{flex:none;border:1px solid var(--line);background:#fff;border-radius:20px;padding:8px 16px;font-size:15px;color:var(--ink)}
+.tabs button.on{background:var(--g);color:#fff;border-color:var(--g);font-weight:700}
+.subs button{padding:5px 12px;font-size:13.5px}
+.subs button.on{background:var(--g2);color:var(--g);border-color:var(--g)}
+.list{background:#fff;border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+.it{display:flex;gap:12px;padding:12px;border-bottom:1px solid var(--line);width:100%;text-align:left;background:#fff;border-left:0;border-right:0;border-top:0;font:inherit;color:inherit}
+.it:last-child{border-bottom:0}
+.it img{width:76px;height:76px;border-radius:10px;object-fit:cover;flex:none;background:#eef2f0}
+.it .t{flex:1;min-width:0}
+.it .n{font-weight:700;font-size:15.5px}
+.it .d{font-size:12.5px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:2px 0}
+.it .p{font-weight:700;font-size:15px}
+.sub-h{background:var(--g2);color:var(--g);font-weight:700;font-size:14px;padding:6px 12px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 0;z-index:30}
+.bar button,.btn{width:100%;border:0;background:var(--g);color:#fff;font-size:16.5px;font-weight:700;border-radius:12px;padding:14px;font-family:inherit}
+.btn[disabled],.bar button[disabled]{background:#b7c2bc}
+.btn.sec{background:#fff;color:var(--g);border:1px solid var(--g)}
+.mask{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:40;display:none}
+.sheet{position:fixed;left:0;right:0;bottom:0;max-height:90vh;overflow:auto;background:#fff;border-radius:18px 18px 0 0;z-index:41;display:none;padding:16px 0 20px}
+.sheet .wrap{max-width:640px}
+.sheet img.big{width:100%;max-height:260px;object-fit:cover;border-radius:12px;background:#eef2f0}
+.sheet h3{margin:12px 0 2px;font-size:19px}
+.sheet .d{color:var(--mut);font-size:14px;margin:0 0 8px}
+.grp{margin:12px 0}
+.grp b{display:block;margin-bottom:6px}
+.grp label{display:inline-block;border:1px solid var(--line);border-radius:10px;padding:9px 16px;margin:0 6px 6px 0;font-size:15px}
+.grp input{display:none}
+.grp input:checked+span{color:var(--g);font-weight:700}
+.grp label:has(input:checked){border-color:var(--g);background:var(--g2)}
+.qty{display:flex;align-items:center;gap:14px;margin:10px 0}
+.qty button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:20px;line-height:1}
+.qty span{min-width:22px;text-align:center;font-weight:700}
+.page{display:none}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.card h2{margin:0 0 10px;font-size:17px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.row:last-child{border-bottom:0}
+.row small{display:block;color:var(--mut);font-size:12.5px}
+.tot{font-size:18px;font-weight:800}
+.warn{color:var(--red);font-size:13.5px;margin:6px 0}
+.mut{color:var(--mut);font-size:13px}
+.pay{display:flex;align-items:center;gap:10px;border:1.5px solid var(--g);background:var(--g2);border-radius:12px;padding:12px 14px;font-size:15px}
+.pay i{width:16px;height:16px;border-radius:50%;border:5px solid var(--g);background:#fff;flex:none}
+footer{padding:20px 0 30px;color:var(--mut);font-size:12.5px;line-height:1.7}
+footer a{color:var(--g)}
+.rm{border:0;background:none;color:var(--mut);font-size:13px;text-decoration:underline}
+.mini{display:inline-flex;align-items:center;gap:8px}
+.mini button{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:16px}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><b>프렌즈스크린 오리점 · 메뉴 주문</b><a href="../">서비스 소개</a></div></div>
+<div class="demo"><div class="wrap">카드사 심사용 주문 화면입니다. 결제창은 토스페이먼츠 <b>테스트 환경</b>으로 연결되며 실제 결제·청구는 이루어지지 않습니다.</div></div>
+
+<div class="wrap">
+<!-- 메뉴 -->
+<div id="p-menu" class="page">
+<div class="tabs" id="cats"></div>
+<div class="tabs subs" id="subs"></div>
+<div class="list" id="list"></div>
+</div>
+
+<!-- 장바구니 -->
+<div id="p-cart" class="page">
+<div class="card"><h2>장바구니</h2><div id="cartRows"></div>
+<div class="row"><span>합계 (부가세 포함)</span><span class="tot" id="cartTot"></span></div>
+<div class="warn" id="cartWarn"></div></div>
+<button class="btn" id="toCheckout">주문하기</button>
+<p style="text-align:center"><button class="rm" id="backMenu">메뉴 더 담기</button></p>
+</div>
+
+<!-- 주문하기 -->
+<div id="p-checkout" class="page">
+<div class="card"><h2>주문 내용 확인</h2><div id="ckRows"></div>
+<div class="row"><span>결제 금액 (부가세 포함)</span><span class="tot" id="ckTot"></span></div></div>
+<div class="card"><h2>수령 방법</h2><div style="font-size:14.5px">매장 안 현장 주문입니다. 결제 후 <b>카운터에서 직접 받아 가세요.</b> 택배·배달은 하지 않습니다.</div></div>
+<div class="card"><h2>결제 수단</h2><div class="pay"><i></i><div><b>신용·체크카드</b><br><span class="mut">토스페이먼츠 결제창에서 카드사를 선택해 결제합니다.</span></div></div>
+<p class="mut" style="margin:10px 0 0">결제하면 <a href="../#refund">취소·환불 정책</a>에 동의한 것으로 봅니다. 회원가입 없이 비회원으로 결제할 수 있습니다.</p></div>
+<button class="btn" id="payBtn">결제하기</button>
+<div class="warn" id="payErr"></div>
+<p style="text-align:center"><button class="rm" id="backCart">장바구니로 돌아가기</button></p>
+</div>
+</div>
+
+<div class="bar" id="cartBar" style="display:none"><div class="wrap"><button id="openCart"></button></div></div>
+<div class="mask" id="mask"></div>
+<div class="sheet" id="sheet"><div class="wrap" id="sheetBody"></div></div>
+
+<footer><div class="wrap">
+<b>프렌즈 스크린 오리점&amp;샐러리아 죽전점</b><br>
+대표자 장대일 · 사업자등록번호 309-22-02528<br>
+통신판매업 신고번호 <span style="background:#fff1b8;padding:0 4px;border-radius:4px">[신고 진행 중 — 발급되면 번호 입력]</span><br>
+사업장 주소 경기도 용인시 수지구 용구대로 2793, 지하1층 B03호 (죽전동, LH 청년나래家)<br>
+전화 <a href="tel:0315480933">031-548-0933</a> · 이메일 <a href="mailto:minamdale007@gmail.com">minamdale007@gmail.com</a><br>
+운영 시간 오전 10시 ~ 오후 10시<br>
+<a href="../#refund">취소·환불 정책</a> · <a href="../">서비스 소개</a> · 전자결제는 토스페이먼츠를 통해 제공됩니다.
+</div></footer>
+
+<script src="config.js"></script>
+<script src="https://js.tosspayments.com/v2/standard"></script>
+<script>
+const MENU={"categories": ["분식", "음료", "샐러리아"], "subcats": {"음료": ["커피", "라떼·티", "스무디", "에이드·콤부차", "주스"], "샐러리아": ["샐러드", "샌드위치", "포케", "커리 덮밥", "단백질 도시락"]}, "items": [{"id": 1, "name": "김치볶음밥+떡볶이 세트", "cat": "분식", "sub": "", "price": 12900, "desc": "떡볶이와 김치볶음밥의 매콤함의 조화 완벽한 든든한 끼 세트", "groups": [], "img": "img/1.jpg"}, {"id": 2, "name": "토마토비프 마녀스프", "cat": "분식", "sub": "", "price": 7000, "desc": "소고기, 블랙페퍼, 각종 신선한 야채로 우려낸 매콤한 고단백, 저지방 시그니처 마녀스프", "groups": [], "img": "img/2.jpg"}, {"id": 3, "name": "체다치즈 듬뿍 에그인헬", "cat": "분식", "sub": "", "price": 9900, "desc": "진하게 끓인 토마토 스튜에 계란을 부드럽게 담아 체다치즈를 듬뿍 더한 에그인헬", "groups": [], "img": "img/3.jpg"}, {"id": 4, "name": "체다치즈듬뿍떡볶이", "cat": "분식", "sub": "", "price": 6000, "desc": "호로록 밀떡 떡볶이~ 체다치즈 듬뿍~ 식어도 전자레인지 1분이면 OK", "groups": [], "img": "img/4.jpg"}, {"id": 5, "name": "체다치즈 듬뿍 계란볶이", "cat": "분식", "sub": "", "price": 6900, "desc": "쫄깃한 떡 대신 통통한 계란을 가득 넣어 만든 색다른 계란볶이", "groups": [], "img": "img/5.jpg"}, {"id": 6, "name": "김치볶음밥", "cat": "분식", "sub": "", "price": 6900, "desc": "계란후라이와 바삭바삭 어니언후레이크를 얹은~ 고소하고 담백한 김치볶음밥", "groups": [], "img": "img/6.jpg"}, {"id": 7, "name": "목살김치볶음밥", "cat": "분식", "sub": "", "price": 9900, "desc": "바로 구운 고소~한 목살과 계란후라이, 어니언후레이크와의 잊을 수 없는 목살김치볶음밥", "groups": [], "img": "img/7.jpg"}, {"id": 8, "name": "카야버터토스트", "cat": "분식", "sub": "", "price": 4900, "desc": "끊을 수 없는 중독성, 동남아의 커스타드 카야버터토스트", "groups": [], "img": "img/8.jpg"}, {"id": 9, "name": "누텔라버터토스트", "cat": "분식", "sub": "", "price": 4900, "desc": "끊을 수 없는 중독성, 초코계의 에르메스 누텔라버터토스트", "groups": [], "img": "img/9.jpg"}, {"id": 10, "name": "햄치즈에그토스트", "cat": "분식", "sub": "", "price": 6900, "desc": "바삭한 식빵에, 보들보들 고소한 에그마요, 짭쪼름한 햄과 체다치즈의 조합 햄치즈에그토스트", "groups": [], "img": "img/10.jpg"}, {"id": 11, "name": "그래놀라그릭요거트", "cat": "분식", "sub": "", "price": 7500, "desc": "48시간의 기다림. 꾸덕꾸덕 플레인 그릭요거트와, 그래놀라 가득", "groups": [], "img": "img/11.jpg"}, {"id": 12, "name": "망고그래놀라그릭요거트", "cat": "분식", "sub": "", "price": 8500, "desc": "망고, 그래놀라와 48시간에 걸쳐 만들어진 꾸덕꾸덕 수제 그릭요거트", "groups": [], "img": "img/12.jpg"}, {"id": 13, "name": "블루베리바나나그릭요거트", "cat": "분식", "sub": "", "price": 8500, "desc": "블루베리, 바나나, 그래놀라와 48시간에 걸쳐 만들어진 꾸덕꾸덕 수제 그릭요거트", "groups": [], "img": "img/13.jpg"}, {"id": 14, "name": "과일꾸덕그릭요거트", "cat": "분식", "sub": "", "price": 8500, "desc": "망고, 믹스베리, 블루베리, 그래놀라가 듬뿍 꾸덕꾸덕한 그릭요거트", "groups": [], "img": "img/14.jpg"}, {"id": 15, "name": "(한강라면!!)신라면", "cat": "분식", "sub": "", "price": 4500, "desc": "", "groups": [], "img": "img/15.jpg"}, {"id": 16, "name": "(한강라면!!)안성탕면", "cat": "분식", "sub": "", "price": 4500, "desc": "", "groups": [], "img": "img/16.jpg"}, {"id": 17, "name": "날계란 추가!!", "cat": "분식", "sub": "", "price": 1000, "desc": "", "groups": [], "img": "img/17.jpg"}, {"id": 18, "name": "햇반", "cat": "분식", "sub": "", "price": 2500, "desc": "", "groups": [], "img": "img/18.jpg"}, {"id": 19, "name": "아메리카노", "cat": "음료", "sub": "커피", "price": 3800, "desc": "본사자체 로스팅 최상급 원두로 내린 프리미엄 아메리카노", "groups": [{"name": "온도", "req": true, "multi": false, "choices": [{"name": "아이스", "price": 0}, {"name": "핫", "price": 0}]}], "img": "img/19.jpg"}, {"id": 20, "name": "헤이즐넛아메리카노", "cat": "음료", "sub": "커피", "price": 4000, "desc": "향긋한 헤이즐넛 시럽을 가미한 고소하고 달콤한 아메리카노", "groups": [{"name": "온도", "req": true, "multi": false, "choices": [{"name": "아이스", "price": 0}, {"name": "핫", "price": 0}]}], "img": "img/20.jpg"}, {"id": 21, "name": "아샷추", "cat": "음료", "sub": "커피", "price": 4300, "desc": "달콤한 복숭아아이스티와 샐러리아 프리미엄 원두의 고소하고 부드러운 향 아샷추", "groups": [], "img": "img/21.jpg"}, {"id": 22, "name": "꿀아메리카노", "cat": "음료", "sub": "커피", "price": 4300, "desc": "부드러운 에스프레소에 아카시아 꿀을 블렌딩한 꿀아메리카노", "groups": [{"name": "온도", "req": true, "multi": false, "choices": [{"name": "아이스", "price": 0}, {"name": "핫", "price": 0}]}], "img": "img/22.jpg"}, {"id": 23, "name": "카페라떼", "cat": "음료", "sub": "커피", "price": 4200, "desc": "프리미엄 원두의 향과 고소한 우유 본연의 맛을 제대로 살린 카페라떼", "groups": [{"name": "온도", "req": true, "multi": false, "choices": [{"name": "아이스", "price": 0}, {"name": "핫", "price": 0}]}], "img": "img/23.jpg"}, {"id": 24, "name": "바나나카페라떼", "cat": "음료", "sub": "커피", "price": 4500, "desc": "달콤한 바나나우유에 더해진 풍미가득한 에스프레소", "groups": [{"name": "온도", "req": true, "multi": false, "choices": [{"name": "아이스", "price": 0}, {"name": "핫", "price": 0}]}], "img": "img/24.jpg"}, {"id": 25, "name": "바닐라라떼", "cat": "음료", "sub": "커피", "price": 4500, "desc": "바닐라빈이 그대로 들어간 부드럽고 달콤한 바닐라라떼", "groups": [{"name": "온도", "req": true, "multi": false, "choices": [{"name": "아이스", "price": 0}, {"name": "핫", "price": 0}]}], "img": "img/25.jpg"}, {"id": 26, "name": "헤이즐넛라떼", "cat": "음료", "sub": "커피", "price": 4500, "desc": "향긋한 헤이즐넛 시럽이 들어간 부드럽고 고소한 라떼", "groups": [{"name": "온도", "req": true, "multi": false, "choices": [{"name": "아이스", "price": 0}, {"name": "핫", "price": 0}]}], "img": "img/26.jpg"}, {"id": 27, "name": "카라멜마끼아또", "cat": "음료", "sub": "커피", "price": 4500, "desc": "에스프레소, 우유, 카라멜이 어우러진 달콤한 커피", "groups": [{"name": "온도", "req": true, "multi": false, "choices": [{"name": "아이스", "price": 0}, {"name": "핫", "price": 0}]}], "img": "img/27.jpg"}, {"id": 28, "name": "헤이즐넛카페모카", "cat": "음료", "sub": "커피", "price": 4500, "desc": "달콤한 초코와 향긋한 헤이즐넛이 들어가 달콤 쌉싸름한 맛이 조화를 이루는 음료", "groups": [{"name": "온도", "req": true, "multi": false, "choices": [{"name": "아이스", "price": 0}, {"name": "핫", "price": 0}]}], "img": "img/28.jpg"}, {"id": 29, "name": "카페모카", "cat": "음료", "sub": "커피", "price": 4500, "desc": "입 안에서 가득 퍼지는 다크초코의 향이 매력적인 커피", "groups": [{"name": "온도", "req": true, "multi": false, "choices": [{"name": "아이스", "price": 0}, {"name": "핫", "price": 0}]}], "img": "img/29.jpg"}, {"id": 30, "name": "원조다방커피", "cat": "음료", "sub": "커피", "price": 4900, "desc": "어릴 적 엄마 아빠가 마시던 추억의 원조다방커피", "groups": [{"name": "온도", "req": true, "multi": false, "choices": [{"name": "아이스", "price": 0}, {"name": "핫", "price": 0}]}], "img": "img/30.jpg"}, {"id": 31, "name": "키토방탄커피", "cat": "음료", "sub": "커피", "price": 4900, "desc": "MCT오일을 더한 담백한 방탄커피", "groups": [{"name": "온도", "req": true, "multi": false, "choices": [{"name": "아이스", "price": 0}, {"name": "핫", "price": 0}]}], "img": "img/31.jpg"}, {"id": 32, "name": "돌체라떼", "cat": "음료", "sub": "커피", "price": 5000, "desc": "달콤한 연유와 우유, 프리미엄 원두로 맛을 낸 부드럽고 달콤한 돌체라떼", "groups": [{"name": "온도", "req": true, "multi": false, "choices": [{"name": "아이스", "price": 0}, {"name": "핫", "price": 0}]}], "img": "img/32.jpg"}, {"id": 33, "name": "초코라떼", "cat": "음료", "sub": "라떼·티", "price": 4200, "desc": "나른한 오후를 깨우는 달콤한 초코라떼 한 잔", "groups": [], "img": "img/33.jpg"}, {"id": 34, "name": "밀크티라떼", "cat": "음료", "sub": "라떼·티", "price": 4200, "desc": "엄선한 얼그레이로 만든 깊은 풍미를 자랑하는 밀크티라떼", "groups": [], "img": "img/34.jpg"}, {"id": 35, "name": "녹차라떼", "cat": "음료", "sub": "라떼·티", "price": 4800, "desc": "차별화된 샐러리아만의 향긋한 특제 녹차와 부드러운 우유의 만남", "groups": [], "img": "img/35.jpg"}, {"id": 36, "name": "추억의미숫가루", "cat": "음료", "sub": "라떼·티", "price": 4800, "desc": "다섯 가지 곡물이 들어가 진한 맛을 자랑하는 고소하고 달달한 미숫가루", "groups": [], "img": "img/36.jpg"}, {"id": 37, "name": "흑당라떼", "cat": "음료", "sub": "라떼·티", "price": 5000, "desc": "홍차의 향긋함에 진한 달콤한을 더한 흑당밀크티", "groups": [], "img": "img/37.jpg"}, {"id": 38, "name": "딸기스무디", "cat": "음료", "sub": "스무디", "price": 4500, "desc": "딸기를 아끼지 않고 가득 넣어 꾸덕꾸덕한 스무디", "groups": [], "img": "img/38.jpg"}, {"id": 39, "name": "망고스무디", "cat": "음료", "sub": "스무디", "price": 4500, "desc": "망고를 아끼지 않고 가득 넣어 꾸덕꾸덕한 스무디", "groups": [], "img": "img/39.jpg"}, {"id": 40, "name": "딸기요거트스무디", "cat": "음료", "sub": "스무디", "price": 5200, "desc": "비타민에 유산균까지 챙길 수 있는 꾸떡꾸덕한 딸기요거트스무디", "groups": [], "img": "img/40.jpg"}, {"id": 41, "name": "망고요거트스무디", "cat": "음료", "sub": "스무디", "price": 5200, "desc": "비타민에 유산균까지 챙길 수 있는 꾸떡꾸덕한 망고요거트스무디", "groups": [], "img": "img/41.jpg"}, {"id": 42, "name": "플레인요거트스무디", "cat": "음료", "sub": "스무디", "price": 5200, "desc": "유산균 가득 꾸덕꾸덕한 플레인요거트스무디", "groups": [], "img": "img/42.jpg"}, {"id": 43, "name": "딸기에이드", "cat": "음료", "sub": "에이드·콤부차", "price": 5500, "desc": "봄의 향기가 그리울 땐, 새콤달콤 청량한 딸기에이드", "groups": [], "img": "img/43.jpg"}, {"id": 44, "name": "레몬에이드", "cat": "음료", "sub": "에이드·콤부차", "price": 5500, "desc": "비타 가득 새콤달콤 청량한 레몬에이드", "groups": [], "img": "img/44.jpg"}, {"id": 45, "name": "자몽에이드", "cat": "음료", "sub": "에이드·콤부차", "price": 5500, "desc": "한 번 마시면 다시 찾게 된다는 달콤쌉쌀 자몽에이드", "groups": [], "img": "img/45.jpg"}, {"id": 46, "name": "제로 칼로리 콤부차 레몬", "cat": "음료", "sub": "에이드·콤부차", "price": 3800, "desc": "효모 발효로 완성한 청량한 콤부차 레몬", "groups": [], "img": "img/46.jpg"}, {"id": 47, "name": "제로 칼로리 콤부차 히비스커스", "cat": "음료", "sub": "에이드·콤부차", "price": 3800, "desc": "효모 발효로 완성한 청량한 콤부차 히비스커스", "groups": [], "img": "img/47.jpg"}, {"id": 48, "name": "제로 칼로리 콤부차 샤인머스켓", "cat": "음료", "sub": "에이드·콤부차", "price": 3800, "desc": "효모 발효로 완성한 청량한 콤부차 샤인머스켓", "groups": [], "img": "img/48.jpg"}, {"id": 49, "name": "제로 칼로리 콤부차 복숭아", "cat": "음료", "sub": "에이드·콤부차", "price": 3800, "desc": "효모 발효로 완성한 청량한 콤부차 복숭아", "groups": [], "img": "img/49.jpg"}, {"id": 50, "name": "딸기주스", "cat": "음료", "sub": "주스", "price": 6000, "desc": "비타민 팡팡// 봄날의 향기를 느낄 수 있는 딸기주스", "groups": [], "img": "img/50.jpg"}, {"id": 51, "name": "딸기 바나나 주스", "cat": "음료", "sub": "주스", "price": 6000, "desc": "상큼한 딸기와 부드럽고 달콤한 바나나가 만나 새콤달콤한 주스", "groups": [], "img": "img/51.jpg"}, {"id": 52, "name": "망고주스", "cat": "음료", "sub": "주스", "price": 6000, "desc": "비타민 팡팡// 달콤한 망고주스", "groups": [], "img": "img/52.jpg"}, {"id": 53, "name": "생과일토마토주스", "cat": "음료", "sub": "주스", "price": 6000, "desc": "가볍고 깔끔한 토마토주스", "groups": [], "img": "img/53.jpg"}, {"id": 54, "name": "아보카도바나나주스", "cat": "음료", "sub": "주스", "price": 7000, "desc": "슈퍼푸드 아보카도와 식이섬유가 풍부한 바나나로 만든 식사 대용으로 좋은 쉐이크", "groups": [], "img": "img/54.jpg"}, {"id": 55, "name": "바나나라떼", "cat": "음료", "sub": "주스", "price": 4000, "desc": "바나나를 통째로 갈아만든 달콤한 바나나 주스", "groups": [], "img": "img/55.jpg"}, {"id": 56, "name": "풀드포크 타코샐러드", "cat": "샐러리아", "sub": "샐러드", "price": 12900, "desc": "부드러운 풀드포크와 과카몰리, 피코데가요를 풍성하게 즐기는 타코 샐러드", "groups": [], "img": "img/56.jpg"}, {"id": 57, "name": "스파이시 쉬림프 타코샐러드", "cat": "샐러리아", "sub": "샐러드", "price": 12900, "desc": "탱글하고 매콤한 쉬림프에 과카몰리와 피코데가요를 곁들인 타코 샐러드", "groups": [], "img": "img/57.jpg"}, {"id": 58, "name": "풀드치킨 타코샐러드", "cat": "샐러리아", "sub": "샐러드", "price": 12500, "desc": "담백한 풀드치킨에 과카몰리와 피코데가요를 풍성하게 곁들인 타코 샐러드", "groups": [], "img": "img/58.jpg"}, {"id": 59, "name": "치킨크랜베리 샐러드", "cat": "샐러리아", "sub": "샐러드", "price": 8900, "desc": "부드러운 닭가슴살에 크랜베리와 호두, 신선한 채소를 더한 든든한 한 끼", "groups": [], "img": "img/59.jpg"}, {"id": 60, "name": "게살와사비샐러드", "cat": "샐러리아", "sub": "샐러드", "price": 8500, "desc": "톡쏘는 와사비와 꼬들꼬들 싱싱한 게살의 조화, 가볍고 깔끔한 한끼를 책임질 게살와사비샐러드", "groups": [], "img": "img/60.jpg"}, {"id": 61, "name": "단호박샐러드", "cat": "샐러리아", "sub": "샐러드", "price": 8500, "desc": "달콤한 단호박 한가득. 기분 좋아지는 달콤달콤 단호박, 가볍고 깔끔한 한끼 단호박샐러드", "groups": [], "img": "img/61.jpg"}, {"id": 62, "name": "스팀닭가슴살샐러드", "cat": "샐러리아", "sub": "샐러드", "price": 8900, "desc": "단백질 빵빵 다이어트에 정석 닭가슴살 한가득, 닭가슴살 샐러드", "groups": [], "img": "img/62.jpg"}, {"id": 63, "name": "매콤닭가슴살샐러드", "cat": "샐러리아", "sub": "샐러드", "price": 8900, "desc": "단백질 빵빵 다이어트에 정석 매콤 닭가슴살 한가득, 매콤 닭가슴살 샐러드", "groups": [], "img": "img/63.jpg"}, {"id": 64, "name": "리코타치즈샐러드", "cat": "샐러리아", "sub": "샐러드", "price": 8900, "desc": "샐러리아의 특제 리코타치즈. 깔끔하고 고소한 리코타치즈 샐러드", "groups": [], "img": "img/64.jpg"}, {"id": 65, "name": "BLT 샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 6500, "desc": "짭짤한 베이컨에 구운 양파와 치즈, 신선한 채소가 어우러진 풍성한 한 끼", "groups": [], "img": "img/65.jpg"}, {"id": 66, "name": "치킨 크랜베리 샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 6900, "desc": "부드러운 닭가슴살에 크랜베리와 호두, 리코타치즈와 신선한 채소를 더한 샌드위치", "groups": [], "img": "img/66.jpg"}, {"id": 67, "name": "온리에그마요샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 5900, "desc": "단백질폭탄 샐러리아 만의 특제 소스로 만든 에그마요듬뿍 샌드위치", "groups": [], "img": "img/67.jpg"}, {"id": 68, "name": "온리리코타샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 6900, "desc": "리코타치즈가 듬뿍 들어간 샌드위치", "groups": [], "img": "img/68.jpg"}, {"id": 69, "name": "햄치즈샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 6900, "desc": "짭쪼름한 햄, 깊은풍미의 체다치즈, 신선한 토마토와 양상추를 곁들인 샌드위치", "groups": [], "img": "img/69.jpg"}, {"id": 70, "name": "햄치즈에그샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 7900, "desc": "고소한 에그마요, 짭쪼롬한 햄, 풍미 깊은 체다치즈의 완벽 밸런스 샌드위치", "groups": [], "img": "img/70.jpg"}, {"id": 71, "name": "게살와사비마요샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 7500, "desc": "톡쏘는 특제 와사비소스와 꼬들꼬들 게살 가득한 샌드위치", "groups": [], "img": "img/71.jpg"}, {"id": 72, "name": "단호박샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 7500, "desc": "달콤한 단호박과, 풍미가득 체다치즈의 단짠단짠 콜라보 단호박 가득 샌드위치", "groups": [], "img": "img/72.jpg"}, {"id": 73, "name": "매콤닭가슴살샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 7900, "desc": "샐러리아만의 특제 매콤 닭가슴살 샌드위치", "groups": [], "img": "img/73.jpg"}, {"id": 74, "name": "단호박닭가슴살샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 8900, "desc": "달콤한 단호박과, 담백한 스팀닭가슴살 가득 샌드위치", "groups": [], "img": "img/74.jpg"}, {"id": 75, "name": "리코타크랜베리샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 8900, "desc": "고소하고 깔끔한 특제 리코타치즈 가득 샌드위치", "groups": [], "img": "img/75.jpg"}, {"id": 76, "name": "아보카도샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 8900, "desc": "고소한 아보카도 풍미 가득 샌드위치", "groups": [], "img": "img/76.jpg"}, {"id": 77, "name": "치킨텐더샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 8900, "desc": "열풍으로 바로 구운 치킨텐더 가득 샌드위치", "groups": [], "img": "img/77.jpg"}, {"id": 78, "name": "소불고기샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 9500, "desc": "단짠단짠 소불고기 가득 샌드위치", "groups": [], "img": "img/78.jpg"}, {"id": 79, "name": "통통쉬림프듬뿍샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 8900, "desc": "특제 칠리소스에 버무린 통통한 새우 가득 샌드위치", "groups": [], "img": "img/79.jpg"}, {"id": 80, "name": "풀드포크샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 9500, "desc": "샐러리아 특제소스로 버무린 풀드포크와, 따끈따끈 계란 후라이가 들어간 샌드위치", "groups": [], "img": "img/80.jpg"}, {"id": 81, "name": "훈제연어리코타샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 10500, "desc": "훈연가득 훈제연어, 깔끔하고 고소한 특제 리코타치즈가 가득한 샌드위치", "groups": [], "img": "img/81.jpg"}, {"id": 82, "name": "생연어리코타샌드위치", "cat": "샐러리아", "sub": "샌드위치", "price": 12500, "desc": "통통하고 신선한 생연어, 샐러리아 특제 양파소스가 가득 들어간 샌드위치", "groups": [], "img": "img/82.jpg"}, {"id": 83, "name": "수비드우삼겹포케", "cat": "샐러리아", "sub": "포케", "price": 14500, "desc": "꼬들꼬들 보들보들 우삼겹을 수북히. 샐러리아만의 기술과 엄선된 수비드우삼겹포케", "groups": [], "img": "img/83.jpg"}, {"id": 84, "name": "부채살포케", "cat": "샐러리아", "sub": "포케", "price": 15900, "desc": "특제 양념을 가미한 부채살 스테이크. 필수 아미노산 8종을 담은 부채살포케", "groups": [], "img": "img/84.jpg"}, {"id": 85, "name": "아보카도훈제연어포케", "cat": "샐러리아", "sub": "포케", "price": 15900, "desc": "싱싱한 연어와 아보카도 한가득. 부드럽고 고소한 아보카도훈제연어포케", "groups": [], "img": "img/85.jpg"}, {"id": 86, "name": "생연어포케50g", "cat": "샐러리아", "sub": "포케", "price": 13900, "desc": "싱싱 그 자체 통통한 생연어 가득. 오메가3가 풍부한 생연어포케", "groups": [], "img": "img/86.jpg"}, {"id": 87, "name": "스팀 닭가슴살 커리 덮밥", "cat": "샐러리아", "sub": "커리 덮밥", "price": 9400, "desc": "깔끔하면서도 만족스러운 한 끼로, 든든하게 즐기고 싶은 날 딱 맞는 닭가슴살 커리 덮밥", "groups": [], "img": "img/87.jpg"}, {"id": 88, "name": "스팀 매콤 닭가슴살 커리 덮밥", "cat": "샐러리아", "sub": "커리 덮밥", "price": 9400, "desc": "깔끔하면서도 만족스러운 한 끼로, 든든하게 즐기고 싶은 날 딱 맞는 매콤 닭가슴살 커리 덮밥", "groups": [], "img": "img/88.jpg"}, {"id": 89, "name": "수비드 닭다리살 커리 덮밥", "cat": "샐러리아", "sub": "커리 덮밥", "price": 9900, "desc": "육즙 가득한 닭다리살의 풍미와 커리의 깊은 맛을 동시에 즐길 수 있는 닭다리살 커리 덮밥", "groups": [], "img": "img/89.jpg"}, {"id": 90, "name": "수비드 매콤 닭다리살 커리 덮밥", "cat": "샐러리아", "sub": "커리 덮밥", "price": 9900, "desc": "육즙 가득한 닭다리살의 풍미와 커리의 깊은 맛을 동시에 즐길 수 있는 매콤 닭다리살 커리 덮밥", "groups": [], "img": "img/90.jpg"}, {"id": 91, "name": "소불고기 커리 덮밥", "cat": "샐러리아", "sub": "커리 덮밥", "price": 11400, "desc": "달짝지근한 간장 베이스로 볶아낸 소불고기에 진한 커리 소스를 더한 소불고기 커리 덮밥", "groups": [], "img": "img/91.jpg"}, {"id": 92, "name": "수비드 우삼겹 커리 덮밥", "cat": "샐러리아", "sub": "커리 덮밥", "price": 11900, "desc": "얇고 부드러운 우삼겹에 진한 커리 소스가 어우러져, 한입마다 고소한 우삼겹 커리 덮밥", "groups": [], "img": "img/92.jpg"}, {"id": 93, "name": "수비드 통삼겹 커리 덮밥", "cat": "샐러리아", "sub": "커리 덮밥", "price": 11900, "desc": "든든하게 고단백 한 끼를 즐기고 싶을 때 제격인 두툼하게 구운 통삼겹 커리", "groups": [], "img": "img/93.jpg"}, {"id": 94, "name": "수비드 풀드포크 커리 덮밥", "cat": "샐러리아", "sub": "커리 덮밥", "price": 11900, "desc": "결결이 찢어진 돼지고기의 부드러운 식감과 은은한 풍미에 커리 소스가 어우러진 풀드포크 커리 덮밥", "groups": [], "img": "img/94.jpg"}, {"id": 95, "name": "스팀 닭가슴살 단백질 도시락", "cat": "샐러리아", "sub": "단백질 도시락", "price": 8400, "desc": "식단이 필요한 날에도 부담 없이 즐길 수 있는 닭가슴살 단백질 도시락", "groups": [], "img": "img/95.jpg"}, {"id": 96, "name": "스팀 매콤 닭가슴살 단백질 도시락", "cat": "샐러리아", "sub": "단백질 도시락", "price": 8400, "desc": "단백질은 챙기고 맛도 포기할 수 없는 매콤닭가슴살 단백질 도시락", "groups": [], "img": "img/96.jpg"}, {"id": 97, "name": "수비드 닭다리살 단백질 도시락", "cat": "샐러리아", "sub": "단백질 도시락", "price": 8900, "desc": "육즙 가득한 닭다리살, 든든한 한 끼가 필요한 날 잘 어울리는 닭다리살 단백질 도시락", "groups": [], "img": "img/97.jpg"}, {"id": 98, "name": "수비드 매콤 닭다리살 단백질 도시락", "cat": "샐러리아", "sub": "단백질 도시락", "price": 8900, "desc": "육즙 가득한 닭다리살, 든든한 한 끼가 필요한 날 잘 어울리는 매콤 닭다리살 단백질 도시락", "groups": [], "img": "img/98.jpg"}, {"id": 99, "name": "훈제오리 단백질 도시락", "cat": "샐러리아", "sub": "단백질 도시락", "price": 9000, "desc": "훈연 향 가득한 훈제오리가 듬뿍, 고소하고 쫄깃하게 즐길 수 있는 훈제오리 단백질 도시락", "groups": [], "img": "img/99.jpg"}, {"id": 100, "name": "목살 단백질 도시락", "cat": "샐러리아", "sub": "단백질 도시락", "price": 9400, "desc": "고소한 풍미를 살린 목살, 단백질과 만족감을 동시에 챙길 수 있는 목살 단백질 도시락", "groups": [], "img": "img/100.jpg"}, {"id": 101, "name": "소불고기 단백질 도시락", "cat": "샐러리아", "sub": "단백질 도시락", "price": 10400, "desc": "달짝지근한 간장 베이스 매일 먹어도 질리지 않는 클래식한 소불고기 단백질 도시락", "groups": [], "img": "img/101.jpg"}, {"id": 102, "name": "수비드 통삼겹 단백질 도시락", "cat": "샐러리아", "sub": "단백질 도시락", "price": 11000, "desc": "두툼하게 구운 통삼겹, 고단백 한 끼를 제대로 즐기고 싶을 때 좋은 통삼겹 단백질 도시락", "groups": [], "img": "img/102.jpg"}, {"id": 103, "name": "수비드 우삼겹 단백질 도시락", "cat": "샐러리아", "sub": "단백질 도시락", "price": 11000, "desc": "얇고 부드러운 우삼겹, 가볍지만 만족도 높은 식사를 원할 때 좋은 우삼겹 단백질 도시락", "groups": [], "img": "img/103.jpg"}, {"id": 104, "name": "수비드 풀드포크 단백질 도시락", "cat": "샐러리아", "sub": "단백질 도시락", "price": 11000, "desc": "결결이 찢은 돼지고기의 부드러운 식감과 은은한 풍미가 어우러진 풀드포크 단백질 도시락", "groups": [], "img": "img/104.jpg"}, {"id": 105, "name": "부채살 단백질 도시락", "cat": "샐러리아", "sub": "단백질 도시락", "price": 12400, "desc": "저지방 고단백으로 깔끔하게 즐기기 좋은 부채살 단백질 도시락", "groups": [], "img": "img/105.jpg"}]};
+const MAX_TOTAL=200000;
+const $=s=>document.querySelector(s);
+const won=n=>n.toLocaleString('ko-KR')+'원';
+let cart=[];
+try{cart=JSON.parse(sessionStorage.getItem('cart')||'[]')}catch(e){}
+const save=()=>{try{sessionStorage.setItem('cart',JSON.stringify(cart))}catch(e){}};
+let cat=MENU.categories[0], sub=null;
+
+function renderTabs(){
+  $('#cats').innerHTML=MENU.categories.map(c=>`<button class="${c===cat?'on':''}" data-c="${c}">${c}</button>`).join('');
+  const subs=MENU.subcats[cat]||[];
+  $('#subs').style.display=subs.length?'flex':'none';
+  $('#subs').innerHTML=subs.length?['전체',...subs].map(s=>`<button class="${(s==='전체'?!sub:s===sub)?'on':''}" data-s="${s}">${s}</button>`).join(''):'';
+}
+function renderList(){
+  const items=MENU.items.filter(i=>i.cat===cat&&(!sub||i.sub===sub));
+  let h='',last=null;
+  items.forEach(i=>{
+    if(i.sub&&!sub&&i.sub!==last){h+=`<div class="sub-h">${i.sub}</div>`;last=i.sub}
+    h+=`<button class="it" data-id="${i.id}"><img src="${i.img}" alt="${i.name}" loading="lazy"><div class="t"><div class="n">${i.name}</div><div class="d">${i.desc||''}</div><div class="p">${won(i.price)}</div></div></button>`;
+  });
+  $('#list').innerHTML=h||'<div style="padding:20px;text-align:center" class="mut">메뉴가 없습니다.</div>';
+}
+document.addEventListener('click',e=>{
+  const c=e.target.closest('#cats button'); if(c){cat=c.dataset.c;sub=null;renderTabs();renderList();return}
+  const s=e.target.closest('#subs button'); if(s){sub=s.dataset.s==='전체'?null:s.dataset.s;renderTabs();renderList();return}
+  const it=e.target.closest('.it'); if(it){openItem(+it.dataset.id)}
+});
+
+let cur=null;
+function openItem(id){
+  const it=MENU.items.find(x=>x.id===id); cur={it,qty:1,sel:{}};
+  (it.groups||[]).forEach((g,gi)=>{ if(g.req&&!g.multi) cur.sel[gi]=[]; });
+  const gh=(it.groups||[]).map((g,gi)=>`<div class="grp"><b>${g.name}${g.req?' (필수)':''}</b>${g.choices.map((c,ci)=>`<label><input type="${g.multi?'checkbox':'radio'}" name="g${gi}" data-g="${gi}" data-c="${ci}"><span>${c.name}${c.price?` +${won(c.price)}`:''}</span></label>`).join('')}</div>`).join('');
+  $('#sheetBody').innerHTML=`<img class="big" src="${it.img}" alt="${it.name}"><h3>${it.name}</h3><p class="d">${it.desc||''}</p><div style="font-weight:800;font-size:18px">${won(it.price)}</div>${gh}
+  <div class="qty"><button id="qm">−</button><span id="qn">1</span><button id="qp">+</button></div>
+  <div class="warn" id="sErr"></div>
+  <button class="btn" id="addBtn"></button><p style="text-align:center"><button class="rm" id="closeSheet">닫기</button></p>`;
+  sheetPrice(); showSheet(true);
+}
+function unit(){let p=cur.it.price;(cur.it.groups||[]).forEach((g,gi)=>(cur.sel[gi]||[]).forEach(ci=>p+=g.choices[ci].price||0));return p}
+function sheetPrice(){ $('#addBtn').textContent=`${won(unit()*cur.qty)} 담기`; }
+function showSheet(on){ $('#mask').style.display=$('#sheet').style.display=on?'block':'none'; }
+document.addEventListener('change',e=>{
+  const t=e.target; if(!t.dataset||t.dataset.g===undefined||!cur)return;
+  const gi=+t.dataset.g,ci=+t.dataset.c,g=cur.it.groups[gi];
+  if(g.multi){const a=cur.sel[gi]||[];cur.sel[gi]=t.checked?[...a,ci]:a.filter(x=>x!==ci)}else cur.sel[gi]=[ci];
+  sheetPrice();
+});
+document.addEventListener('click',e=>{
+  const id=e.target.id; if(!cur&&id!=='x')return;
+  if(id==='qm'){cur.qty=Math.max(1,cur.qty-1);$('#qn').textContent=cur.qty;sheetPrice()}
+  if(id==='qp'){cur.qty=Math.min(20,cur.qty+1);$('#qn').textContent=cur.qty;sheetPrice()}
+  if(id==='closeSheet'||id==='mask')showSheet(false);
+  if(id==='addBtn'){
+    const groups=cur.it.groups||[];
+    for(let gi=0;gi<groups.length;gi++){ if(groups[gi].req&&!(cur.sel[gi]||[]).length){$('#sErr').textContent=`${groups[gi].name}을(를) 선택해 주세요.`;return} }
+    const opts=groups.flatMap((g,gi)=>(cur.sel[gi]||[]).map(ci=>g.choices[ci].name));
+    const key=cur.it.id+'|'+opts.join(',');
+    const ex=cart.find(c=>c.key===key);
+    if(ex)ex.qty=Math.min(20,ex.qty+cur.qty);else cart.push({key,id:cur.it.id,name:cur.it.name,opts,unit:unit(),qty:cur.qty});
+    save();showSheet(false);cur=null;refreshBar();
+  }
+});
+const total=()=>cart.reduce((s,c)=>s+c.unit*c.qty,0);
+const count=()=>cart.reduce((s,c)=>s+c.qty,0);
+function refreshBar(){
+  $('#cartBar').style.display=(count()&&route()==='menu')?'block':'none';
+  $('#openCart').textContent=`장바구니 ${count()}개 · ${won(total())}  보기`;
+}
+$('#openCart').onclick=()=>go('cart');
+$('#backMenu').onclick=()=>go('menu');
+$('#backCart').onclick=()=>go('cart');
+$('#toCheckout').onclick=()=>go('checkout');
+
+function renderCart(){
+  $('#cartRows').innerHTML=cart.length?cart.map((c,i)=>`<div class="row"><div><b>${c.name}</b>${c.opts.length?`<small>${c.opts.join(', ')}</small>`:''}<small>${won(c.unit)}</small></div><div style="text-align:right"><div class="mini"><button data-m="${i}">−</button><b>${c.qty}</b><button data-p="${i}">+</button></div><div>${won(c.unit*c.qty)}</div></div></div>`).join(''):'<div class="mut" style="padding:14px 0">장바구니가 비었습니다.</div>';
+  $('#cartTot').textContent=won(total());
+  const over=total()>MAX_TOTAL;
+  $('#cartWarn').textContent=over?`한 번에 결제할 수 있는 최대 금액은 ${won(MAX_TOTAL)}입니다. 수량을 줄여 주세요.`:'';
+  $('#toCheckout').disabled=!cart.length||over;
+}
+document.addEventListener('click',e=>{
+  const m=e.target.dataset&&e.target.dataset.m, p=e.target.dataset&&e.target.dataset.p;
+  if(m!==undefined&&m!==''){const c=cart[+m];c.qty--;if(c.qty<=0)cart.splice(+m,1);save();renderCart()}
+  if(p!==undefined&&p!==''){const c=cart[+p];c.qty=Math.min(20,c.qty+1);save();renderCart()}
+});
+function renderCheckout(){
+  $('#ckRows').innerHTML=cart.map(c=>`<div class="row"><div>${c.name} × ${c.qty}${c.opts.length?`<small>${c.opts.join(', ')}</small>`:''}</div><div>${won(c.unit*c.qty)}</div></div>`).join('');
+  $('#ckTot').textContent=won(total());
+  $('#payBtn').textContent=`${won(total())} 결제하기`;
+  $('#payBtn').disabled=!cart.length||total()>MAX_TOTAL;
+  $('#payErr').textContent='';
+}
+function orderName(){const f=cart[0];return cart.length>1?`${f.name} 외 ${cart.length-1}건`:f.name}
+function newOrderId(){return 'demo-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8)}
+$('#payBtn').onclick=async()=>{
+  const key=window.TOSS_CLIENT_KEY||'';
+  if(!/^test_(ck|gck)_/.test(key)){$('#payErr').textContent='결제 설정(테스트 키)이 아직 입력되지 않았습니다.';return}
+  if(!cart.length||total()>MAX_TOTAL)return;
+  $('#payBtn').disabled=true;
+  try{
+    const toss=TossPayments(key);
+    const payment=toss.payment({customerKey:TossPayments.ANONYMOUS});
+    const base=location.origin+location.pathname.replace(/[^/]*$/,'');
+    await payment.requestPayment({
+      method:'CARD',
+      amount:{currency:'KRW',value:total()},
+      orderId:newOrderId(),
+      orderName:orderName(),
+      successUrl:base+'success.html',
+      failUrl:base+'fail.html',
+      card:{useEscrow:false,flowMode:'DEFAULT',useCardPoint:false,useAppCardOnly:false}
+    });
+  }catch(err){
+    $('#payErr').textContent=(err&&err.code==='USER_CANCEL')?'결제를 취소하셨습니다. 다시 시도할 수 있습니다.':'결제창을 열지 못했습니다: '+((err&&err.message)||err);
+    $('#payBtn').disabled=false;
+  }
+};
+
+const route=()=>(location.hash.replace('#','')||'menu');
+function go(r){location.hash=r==='menu'?'':r}
+function show(){
+  const r=route(); const page=['menu','cart','checkout'].includes(r)?r:'menu';
+  document.querySelectorAll('.page').forEach(p=>p.style.display='none');
+  $('#p-'+page).style.display='block';
+  if(page==='cart')renderCart(); if(page==='checkout'){ if(!cart.length){go('menu');return} renderCheckout(); }
+  refreshBar(); window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',show);
+renderTabs();renderList();show();
+</script>
+</body>
+</html>

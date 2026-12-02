@@ -29,7 +29,7 @@ th{width:34%;color:var(--mut);font-weight:600}
 .menu .opt{font-size:12.5px;color:var(--g);font-weight:400;margin-left:4px}
 .note{background:var(--g2);border-radius:10px;padding:12px 14px;font-size:14.5px;color:#26443a}
 .need{background:var(--need);padding:0 4px;border-radius:4px}
-footer{padding:22px 0 40px;color:var(--mut);font-size:13.5px}
+footer{padding:22px 0 40px;color:var(--mut);font-size:13px;line-height:1.8}
 a{color:var(--g)}
 </style>
 </head>
@@ -61,19 +61,129 @@ a{color:var(--g)}
 <h2>메뉴와 가격</h2>
 <p class="note">표시된 가격이 결제 금액이며 부가세가 포함되어 있습니다. 메뉴와 가격은 매장 사정에 따라 바뀔 수 있으며, 주문 화면의 가격이 기준입니다.</p>
 <h3>분식</h3>
-<table><tr><td>김치볶음밥+떡볶이 세트<span class="desc">떡볶이와 김치볶음밥의 매콤함의 조화 완벽한 든든한 끼 세트</span></td><td>12,900원</td></tr><tr><td>토마토비프 마녀스프<span class="desc">소고기, 블랙페퍼, 각종 신선한 야채로 우려낸 매콤한 고단백, 저지방 시그니처 마녀스프</span></td><td>7,000원</td></tr><tr><td>체다치즈 듬뿍 에그인헬<span class="desc">진하게 끓인 토마토 스튜에 계란을 부드럽게 담아 체다치즈를 듬뿍 더한 에그인헬</span></td><td>9,900원</td></tr><tr><td>체다치즈듬뿍떡볶이<span class="desc">호로록 밀떡 떡볶이~ 체다치즈 듬뿍~ 식어도 전자레인지 1분이면 OK</span></td><td>6,000원</td></tr><tr><td>체다치즈 듬뿍 계란볶이<span class="desc">쫄깃한 떡 대신 통통한 계란을 가득 넣어 만든 색다른 계란볶이</span></td><td>6,900원</td></tr><tr><td>김치볶음밥<span class="desc">계란후라이와 바삭바삭 어니언후레이크를 얹은~ 고소하고 담백한 김치볶음밥</span></td><td>6,900원</td></tr><tr><td>목살김치볶음밥<span class="desc">바로 구운 고소~한 목살과 계란후라이, 어니언후레이크와의 잊을 수 없는 목살김치볶음밥</span></td><td>9,900원</td></tr><tr><td>카야버터토스트<span class="desc">끊을 수 없는 중독성, 동남아의 커스타드 카야버터토스트</span></td><td>4,900원</td></tr><tr><td>누텔라버터토스트<span class="desc">끊을 수 없는 중독성, 초코계의 에르메스 누텔라버터토스트</span></td><td>4,900원</td></tr><tr><td>햄치즈에그토스트<span class="desc">바삭한 식빵에, 보들보들 고소한 에그마요, 짭쪼름한 햄과 체다치즈의 조합 햄치즈에그토스트</span></td><td>6,900원</td></tr><tr><td>그래놀라그릭요거트<span class="desc">48시간의 기다림. 꾸덕꾸덕 플레인 그릭요거트와, 그래놀라 가득</span></td><td>7,500원</td></tr><tr><td>망고그래놀라그릭요거트<span class="desc">망고, 그래놀라와 48시간에 걸쳐 만들어진 꾸덕꾸덕 수제 그릭요거트</span></td><td>8,500원</td></tr><tr><td>블루베리바나나그릭요거트<span class="desc">블루베리, 바나나, 그래놀라와 48시간에 걸쳐 만들어진 꾸덕꾸덕 수제 그릭요거트</span></td><td>8,500원</td></tr><tr><td>과일꾸덕그릭요거트<span class="desc">망고, 믹스베리, 블루베리, 그래놀라가 듬뿍 꾸덕꾸덕한 그릭요거트</span></td><td>8,500원</td></tr><tr><td>(한강라면!!)신라면</td><td>4,500원</td></tr><tr><td>(한강라면!!)안성탕면</td><td>4,500원</td></tr><tr><td>날계란 추가!!</td><td>1,000원</td></tr><tr><td>햇반</td><td>2,500원</td></tr></table>
+<table>
+<tr><td>김치볶음밥+떡볶이 세트<span class="desc">떡볶이와 김치볶음밥의 매콤함의 조화 완벽한 든든한 끼 세트</span></td><td>12,900원</td></tr>
+<tr><td>토마토비프 마녀스프<span class="desc">소고기, 블랙페퍼, 각종 신선한 야채로 우려낸 매콤한 고단백, 저지방 시그니처 마녀스프</span></td><td>7,000원</td></tr>
+<tr><td>체다치즈 듬뿍 에그인헬<span class="desc">진하게 끓인 토마토 스튜에 계란을 부드럽게 담아 체다치즈를 듬뿍 더한 에그인헬</span></td><td>9,900원</td></tr>
+<tr><td>체다치즈듬뿍떡볶이<span class="desc">호로록 밀떡 떡볶이~ 체다치즈 듬뿍~ 식어도 전자레인지 1분이면 OK</span></td><td>6,000원</td></tr>
+<tr><td>체다치즈 듬뿍 계란볶이<span class="desc">쫄깃한 떡 대신 통통한 계란을 가득 넣어 만든 색다른 계란볶이</span></td><td>6,900원</td></tr>
+<tr><td>김치볶음밥<span class="desc">계란후라이와 바삭바삭 어니언후레이크를 얹은~ 고소하고 담백한 김치볶음밥</span></td><td>6,900원</td></tr>
+<tr><td>목살김치볶음밥<span class="desc">바로 구운 고소~한 목살과 계란후라이, 어니언후레이크와의 잊을 수 없는 목살김치볶음밥</span></td><td>9,900원</td></tr>
+<tr><td>카야버터토스트<span class="desc">끊을 수 없는 중독성, 동남아의 커스타드 카야버터토스트</span></td><td>4,900원</td></tr>
+<tr><td>누텔라버터토스트<span class="desc">끊을 수 없는 중독성, 초코계의 에르메스 누텔라버터토스트</span></td><td>4,900원</td></tr>
+<tr><td>햄치즈에그토스트<span class="desc">바삭한 식빵에, 보들보들 고소한 에그마요, 짭쪼름한 햄과 체다치즈의 조합 햄치즈에그토스트</span></td><td>6,900원</td></tr>
+<tr><td>그래놀라그릭요거트<span class="desc">48시간의 기다림. 꾸덕꾸덕 플레인 그릭요거트와, 그래놀라 가득</span></td><td>7,500원</td></tr>
+<tr><td>망고그래놀라그릭요거트<span class="desc">망고, 그래놀라와 48시간에 걸쳐 만들어진 꾸덕꾸덕 수제 그릭요거트</span></td><td>8,500원</td></tr>
+<tr><td>블루베리바나나그릭요거트<span class="desc">블루베리, 바나나, 그래놀라와 48시간에 걸쳐 만들어진 꾸덕꾸덕 수제 그릭요거트</span></td><td>8,500원</td></tr>
+<tr><td>과일꾸덕그릭요거트<span class="desc">망고, 믹스베리, 블루베리, 그래놀라가 듬뿍 꾸덕꾸덕한 그릭요거트</span></td><td>8,500원</td></tr>
+<tr><td>(한강라면!!)신라면</td><td>4,500원</td></tr>
+<tr><td>(한강라면!!)안성탕면</td><td>4,500원</td></tr>
+<tr><td>날계란 추가!!</td><td>1,000원</td></tr>
+<tr><td>햇반</td><td>2,500원</td></tr>
+</table>
 <h3>음료</h3>
-<h4>커피</h4><table><tr><td>아메리카노 <span class="opt">(온도: 아이스/핫)</span><span class="desc">본사자체 로스팅 최상급 원두로 내린 프리미엄 아메리카노</span></td><td>3,800원</td></tr><tr><td>헤이즐넛아메리카노 <span class="opt">(온도: 아이스/핫)</span><span class="desc">향긋한 헤이즐넛 시럽을 가미한 고소하고 달콤한 아메리카노</span></td><td>4,000원</td></tr><tr><td>아샷추<span class="desc">달콤한 복숭아아이스티와 샐러리아 프리미엄 원두의 고소하고 부드러운 향 아샷추</span></td><td>4,300원</td></tr><tr><td>꿀아메리카노 <span class="opt">(온도: 아이스/핫)</span><span class="desc">부드러운 에스프레소에 아카시아 꿀을 블렌딩한 꿀아메리카노</span></td><td>4,300원</td></tr><tr><td>카페라떼 <span class="opt">(온도: 아이스/핫)</span><span class="desc">프리미엄 원두의 향과 고소한 우유 본연의 맛을 제대로 살린 카페라떼</span></td><td>4,200원</td></tr><tr><td>바나나카페라떼 <span class="opt">(온도: 아이스/핫)</span><span class="desc">달콤한 바나나우유에 더해진 풍미가득한 에스프레소</span></td><td>4,500원</td></tr><tr><td>바닐라라떼 <span class="opt">(온도: 아이스/핫)</span><span class="desc">바닐라빈이 그대로 들어간 부드럽고 달콤한 바닐라라떼</span></td><td>4,500원</td></tr><tr><td>헤이즐넛라떼 <span class="opt">(온도: 아이스/핫)</span><span class="desc">향긋한 헤이즐넛 시럽이 들어간 부드럽고 고소한 라떼</span></td><td>4,500원</td></tr><tr><td>카라멜마끼아또 <span class="opt">(온도: 아이스/핫)</span><span class="desc">에스프레소, 우유, 카라멜이 어우러진 달콤한 커피</span></td><td>4,500원</td></tr><tr><td>헤이즐넛카페모카 <span class="opt">(온도: 아이스/핫)</span><span class="desc">달콤한 초코와 향긋한 헤이즐넛이 들어가 달콤 쌉싸름한 맛이 조화를 이루는 음료</span></td><td>4,500원</td></tr><tr><td>카페모카 <span class="opt">(온도: 아이스/핫)</span><span class="desc">입 안에서 가득 퍼지는 다크초코의 향이 매력적인 커피</span></td><td>4,500원</td></tr><tr><td>원조다방커피 <span class="opt">(온도: 아이스/핫)</span><span class="desc">어릴 적 엄마 아빠가 마시던 추억의 원조다방커피</span></td><td>4,900원</td></tr><tr><td>키토방탄커피 <span class="opt">(온도: 아이스/핫)</span><span class="desc">MCT오일을 더한 담백한 방탄커피</span></td><td>4,900원</td></tr><tr><td>돌체라떼 <span class="opt">(온도: 아이스/핫)</span><span class="desc">달콤한 연유와 우유, 프리미엄 원두로 맛을 낸 부드럽고 달콤한 돌체라떼</span></td><td>5,000원</td></tr></table>
-<h4>라떼·티</h4><table><tr><td>초코라떼<span class="desc">나른한 오후를 깨우는 달콤한 초코라떼 한 잔</span></td><td>4,200원</td></tr><tr><td>밀크티라떼<span class="desc">엄선한 얼그레이로 만든 깊은 풍미를 자랑하는 밀크티라떼</span></td><td>4,200원</td></tr><tr><td>녹차라떼<span class="desc">차별화된 샐러리아만의 향긋한 특제 녹차와 부드러운 우유의 만남</span></td><td>4,800원</td></tr><tr><td>추억의미숫가루<span class="desc">다섯 가지 곡물이 들어가 진한 맛을 자랑하는 고소하고 달달한 미숫가루</span></td><td>4,800원</td></tr><tr><td>흑당라떼<span class="desc">홍차의 향긋함에 진한 달콤한을 더한 흑당밀크티</span></td><td>5,000원</td></tr></table>
-<h4>스무디</h4><table><tr><td>딸기스무디<span class="desc">딸기를 아끼지 않고 가득 넣어 꾸덕꾸덕한 스무디</span></td><td>4,500원</td></tr><tr><td>망고스무디<span class="desc">망고를 아끼지 않고 가득 넣어 꾸덕꾸덕한 스무디</span></td><td>4,500원</td></tr><tr><td>딸기요거트스무디<span class="desc">비타민에 유산균까지 챙길 수 있는 꾸떡꾸덕한 딸기요거트스무디</span></td><td>5,200원</td></tr><tr><td>망고요거트스무디<span class="desc">비타민에 유산균까지 챙길 수 있는 꾸떡꾸덕한 망고요거트스무디</span></td><td>5,200원</td></tr><tr><td>플레인요거트스무디<span class="desc">유산균 가득 꾸덕꾸덕한 플레인요거트스무디</span></td><td>5,200원</td></tr></table>
-<h4>에이드·콤부차</h4><table><tr><td>딸기에이드<span class="desc">봄의 향기가 그리울 땐, 새콤달콤 청량한 딸기에이드</span></td><td>5,500원</td></tr><tr><td>레몬에이드<span class="desc">비타 가득 새콤달콤 청량한 레몬에이드</span></td><td>5,500원</td></tr><tr><td>자몽에이드<span class="desc">한 번 마시면 다시 찾게 된다는 달콤쌉쌀 자몽에이드</span></td><td>5,500원</td></tr><tr><td>제로 칼로리 콤부차 레몬<span class="desc">효모 발효로 완성한 청량한 콤부차 레몬</span></td><td>3,800원</td></tr><tr><td>제로 칼로리 콤부차 히비스커스<span class="desc">효모 발효로 완성한 청량한 콤부차 히비스커스</span></td><td>3,800원</td></tr><tr><td>제로 칼로리 콤부차 샤인머스켓<span class="desc">효모 발효로 완성한 청량한 콤부차 샤인머스켓</span></td><td>3,800원</td></tr><tr><td>제로 칼로리 콤부차 복숭아<span class="desc">효모 발효로 완성한 청량한 콤부차 복숭아</span></td><td>3,800원</td></tr></table>
-<h4>주스</h4><table><tr><td>딸기주스<span class="desc">비타민 팡팡// 봄날의 향기를 느낄 수 있는 딸기주스</span></td><td>6,000원</td></tr><tr><td>딸기 바나나 주스<span class="desc">상큼한 딸기와 부드럽고 달콤한 바나나가 만나 새콤달콤한 주스</span></td><td>6,000원</td></tr><tr><td>망고주스<span class="desc">비타민 팡팡// 달콤한 망고주스</span></td><td>6,000원</td></tr><tr><td>생과일토마토주스<span class="desc">가볍고 깔끔한 토마토주스</span></td><td>6,000원</td></tr><tr><td>아보카도바나나주스<span class="desc">슈퍼푸드 아보카도와 식이섬유가 풍부한 바나나로 만든 식사 대용으로 좋은 쉐이크</span></td><td>7,000원</td></tr><tr><td>바나나라떼<span class="desc">바나나를 통째로 갈아만든 달콤한 바나나 주스</span></td><td>4,000원</td></tr></table>
+<table>
+<tr><td colspan="2"><h4>커피</h4></td></tr>
+<tr><td>아메리카노<span class="opt">온도: 아이스/핫</span><span class="desc">본사자체 로스팅 최상급 원두로 내린 프리미엄 아메리카노</span></td><td>3,800원</td></tr>
+<tr><td>헤이즐넛아메리카노<span class="opt">온도: 아이스/핫</span><span class="desc">향긋한 헤이즐넛 시럽을 가미한 고소하고 달콤한 아메리카노</span></td><td>4,000원</td></tr>
+<tr><td>아샷추<span class="desc">달콤한 복숭아아이스티와 샐러리아 프리미엄 원두의 고소하고 부드러운 향 아샷추</span></td><td>4,300원</td></tr>
+<tr><td>꿀아메리카노<span class="opt">온도: 아이스/핫</span><span class="desc">부드러운 에스프레소에 아카시아 꿀을 블렌딩한 꿀아메리카노</span></td><td>4,300원</td></tr>
+<tr><td>카페라떼<span class="opt">온도: 아이스/핫</span><span class="desc">프리미엄 원두의 향과 고소한 우유 본연의 맛을 제대로 살린 카페라떼</span></td><td>4,200원</td></tr>
+<tr><td>바나나카페라떼<span class="opt">온도: 아이스/핫</span><span class="desc">달콤한 바나나우유에 더해진 풍미가득한 에스프레소</span></td><td>4,500원</td></tr>
+<tr><td>바닐라라떼<span class="opt">온도: 아이스/핫</span><span class="desc">바닐라빈이 그대로 들어간 부드럽고 달콤한 바닐라라떼</span></td><td>4,500원</td></tr>
+<tr><td>헤이즐넛라떼<span class="opt">온도: 아이스/핫</span><span class="desc">향긋한 헤이즐넛 시럽이 들어간 부드럽고 고소한 라떼</span></td><td>4,500원</td></tr>
+<tr><td>카라멜마끼아또<span class="opt">온도: 아이스/핫</span><span class="desc">에스프레소, 우유, 카라멜이 어우러진 달콤한 커피</span></td><td>4,500원</td></tr>
+<tr><td>헤이즐넛카페모카<span class="opt">온도: 아이스/핫</span><span class="desc">달콤한 초코와 향긋한 헤이즐넛이 들어가 달콤 쌉싸름한 맛이 조화를 이루는 음료</span></td><td>4,500원</td></tr>
+<tr><td>카페모카<span class="opt">온도: 아이스/핫</span><span class="desc">입 안에서 가득 퍼지는 다크초코의 향이 매력적인 커피</span></td><td>4,500원</td></tr>
+<tr><td>원조다방커피<span class="opt">온도: 아이스/핫</span><span class="desc">어릴 적 엄마 아빠가 마시던 추억의 원조다방커피</span></td><td>4,900원</td></tr>
+<tr><td>키토방탄커피<span class="opt">온도: 아이스/핫</span><span class="desc">MCT오일을 더한 담백한 방탄커피</span></td><td>4,900원</td></tr>
+<tr><td>돌체라떼<span class="opt">온도: 아이스/핫</span><span class="desc">달콤한 연유와 우유, 프리미엄 원두로 맛을 낸 부드럽고 달콤한 돌체라떼</span></td><td>5,000원</td></tr>
+<tr><td colspan="2"><h4>라떼·티</h4></td></tr>
+<tr><td>초코라떼<span class="desc">나른한 오후를 깨우는 달콤한 초코라떼 한 잔</span></td><td>4,200원</td></tr>
+<tr><td>밀크티라떼<span class="desc">엄선한 얼그레이로 만든 깊은 풍미를 자랑하는 밀크티라떼</span></td><td>4,200원</td></tr>
+<tr><td>녹차라떼<span class="desc">차별화된 샐러리아만의 향긋한 특제 녹차와 부드러운 우유의 만남</span></td><td>4,800원</td></tr>
+<tr><td>추억의미숫가루<span class="desc">다섯 가지 곡물이 들어가 진한 맛을 자랑하는 고소하고 달달한 미숫가루</span></td><td>4,800원</td></tr>
+<tr><td>흑당라떼<span class="desc">홍차의 향긋함에 진한 달콤한을 더한 흑당밀크티</span></td><td>5,000원</td></tr>
+<tr><td colspan="2"><h4>스무디</h4></td></tr>
+<tr><td>딸기스무디<span class="desc">딸기를 아끼지 않고 가득 넣어 꾸덕꾸덕한 스무디</span></td><td>4,500원</td></tr>
+<tr><td>망고스무디<span class="desc">망고를 아끼지 않고 가득 넣어 꾸덕꾸덕한 스무디</span></td><td>4,500원</td></tr>
+<tr><td>딸기요거트스무디<span class="desc">비타민에 유산균까지 챙길 수 있는 꾸떡꾸덕한 딸기요거트스무디</span></td><td>5,200원</td></tr>
+<tr><td>망고요거트스무디<span class="desc">비타민에 유산균까지 챙길 수 있는 꾸떡꾸덕한 망고요거트스무디</span></td><td>5,200원</td></tr>
+<tr><td>플레인요거트스무디<span class="desc">유산균 가득 꾸덕꾸덕한 플레인요거트스무디</span></td><td>5,200원</td></tr>
+<tr><td colspan="2"><h4>에이드·콤부차</h4></td></tr>
+<tr><td>딸기에이드<span class="desc">봄의 향기가 그리울 땐, 새콤달콤 청량한 딸기에이드</span></td><td>5,500원</td></tr>
+<tr><td>레몬에이드<span class="desc">비타 가득 새콤달콤 청량한 레몬에이드</span></td><td>5,500원</td></tr>
+<tr><td>자몽에이드<span class="desc">한 번 마시면 다시 찾게 된다는 달콤쌉쌀 자몽에이드</span></td><td>5,500원</td></tr>
+<tr><td>제로 칼로리 콤부차 레몬<span class="desc">효모 발효로 완성한 청량한 콤부차 레몬</span></td><td>3,800원</td></tr>
+<tr><td>제로 칼로리 콤부차 히비스커스<span class="desc">효모 발효로 완성한 청량한 콤부차 히비스커스</span></td><td>3,800원</td></tr>
+<tr><td>제로 칼로리 콤부차 샤인머스켓<span class="desc">효모 발효로 완성한 청량한 콤부차 샤인머스켓</span></td><td>3,800원</td></tr>
+<tr><td>제로 칼로리 콤부차 복숭아<span class="desc">효모 발효로 완성한 청량한 콤부차 복숭아</span></td><td>3,800원</td></tr>
+<tr><td colspan="2"><h4>주스</h4></td></tr>
+<tr><td>딸기주스<span class="desc">비타민 팡팡// 봄날의 향기를 느낄 수 있는 딸기주스</span></td><td>6,000원</td></tr>
+<tr><td>딸기 바나나 주스<span class="desc">상큼한 딸기와 부드럽고 달콤한 바나나가 만나 새콤달콤한 주스</span></td><td>6,000원</td></tr>
+<tr><td>망고주스<span class="desc">비타민 팡팡// 달콤한 망고주스</span></td><td>6,000원</td></tr>
+<tr><td>생과일토마토주스<span class="desc">가볍고 깔끔한 토마토주스</span></td><td>6,000원</td></tr>
+<tr><td>아보카도바나나주스<span class="desc">슈퍼푸드 아보카도와 식이섬유가 풍부한 바나나로 만든 식사 대용으로 좋은 쉐이크</span></td><td>7,000원</td></tr>
+<tr><td>바나나라떼<span class="desc">바나나를 통째로 갈아만든 달콤한 바나나 주스</span></td><td>4,000원</td></tr>
+</table>
 <h3>샐러리아</h3>
-<h4>샐러드</h4><table><tr><td>풀드포크 타코샐러드<span class="desc">부드러운 풀드포크와 과카몰리, 피코데가요를 풍성하게 즐기는 타코 샐러드</span></td><td>12,900원</td></tr><tr><td>스파이시 쉬림프 타코샐러드<span class="desc">탱글하고 매콤한 쉬림프에 과카몰리와 피코데가요를 곁들인 타코 샐러드</span></td><td>12,900원</td></tr><tr><td>풀드치킨 타코샐러드<span class="desc">담백한 풀드치킨에 과카몰리와 피코데가요를 풍성하게 곁들인 타코 샐러드</span></td><td>12,500원</td></tr><tr><td>치킨크랜베리 샐러드<span class="desc">부드러운 닭가슴살에 크랜베리와 호두, 신선한 채소를 더한 든든한 한 끼</span></td><td>8,900원</td></tr><tr><td>게살와사비샐러드<span class="desc">톡쏘는 와사비와 꼬들꼬들 싱싱한 게살의 조화, 가볍고 깔끔한 한끼를 책임질 게살와사비샐러드</span></td><td>8,500원</td></tr><tr><td>단호박샐러드<span class="desc">달콤한 단호박 한가득. 기분 좋아지는 달콤달콤 단호박, 가볍고 깔끔한 한끼 단호박샐러드</span></td><td>8,500원</td></tr><tr><td>스팀닭가슴살샐러드<span class="desc">단백질 빵빵 다이어트에 정석 닭가슴살 한가득, 닭가슴살 샐러드</span></td><td>8,900원</td></tr><tr><td>매콤닭가슴살샐러드<span class="desc">단백질 빵빵 다이어트에 정석 매콤 닭가슴살 한가득, 매콤 닭가슴살 샐러드</span></td><td>8,900원</td></tr><tr><td>리코타치즈샐러드<span class="desc">샐러리아의 특제 리코타치즈. 깔끔하고 고소한 리코타치즈 샐러드</span></td><td>8,900원</td></tr></table>
-<h4>샌드위치</h4><table><tr><td>BLT 샌드위치<span class="desc">짭짤한 베이컨에 구운 양파와 치즈, 신선한 채소가 어우러진 풍성한 한 끼</span></td><td>6,500원</td></tr><tr><td>치킨 크랜베리 샌드위치<span class="desc">부드러운 닭가슴살에 크랜베리와 호두, 리코타치즈와 신선한 채소를 더한 샌드위치</span></td><td>6,900원</td></tr><tr><td>온리에그마요샌드위치<span class="desc">단백질폭탄 샐러리아 만의 특제 소스로 만든 에그마요듬뿍 샌드위치</span></td><td>5,900원</td></tr><tr><td>온리리코타샌드위치<span class="desc">리코타치즈가 듬뿍 들어간 샌드위치</span></td><td>6,900원</td></tr><tr><td>햄치즈샌드위치<span class="desc">짭쪼름한 햄, 깊은풍미의 체다치즈, 신선한 토마토와 양상추를 곁들인 샌드위치</span></td><td>6,900원</td></tr><tr><td>햄치즈에그샌드위치<span class="desc">고소한 에그마요, 짭쪼롬한 햄, 풍미 깊은 체다치즈의 완벽 밸런스 샌드위치</span></td><td>7,900원</td></tr><tr><td>게살와사비마요샌드위치<span class="desc">톡쏘는 특제 와사비소스와 꼬들꼬들 게살 가득한 샌드위치</span></td><td>7,500원</td></tr><tr><td>단호박샌드위치<span class="desc">달콤한 단호박과, 풍미가득 체다치즈의 단짠단짠 콜라보 단호박 가득 샌드위치</span></td><td>7,500원</td></tr><tr><td>매콤닭가슴살샌드위치<span class="desc">샐러리아만의 특제 매콤 닭가슴살 샌드위치</span></td><td>7,900원</td></tr><tr><td>단호박닭가슴살샌드위치<span class="desc">달콤한 단호박과, 담백한 스팀닭가슴살 가득 샌드위치</span></td><td>8,900원</td></tr><tr><td>리코타크랜베리샌드위치<span class="desc">고소하고 깔끔한 특제 리코타치즈 가득 샌드위치</span></td><td>8,900원</td></tr><tr><td>아보카도샌드위치<span class="desc">고소한 아보카도 풍미 가득 샌드위치</span></td><td>8,900원</td></tr><tr><td>치킨텐더샌드위치<span class="desc">열풍으로 바로 구운 치킨텐더 가득 샌드위치</span></td><td>8,900원</td></tr><tr><td>소불고기샌드위치<span class="desc">단짠단짠 소불고기 가득 샌드위치</span></td><td>9,500원</td></tr><tr><td>통통쉬림프듬뿍샌드위치<span class="desc">특제 칠리소스에 버무린 통통한 새우 가득 샌드위치</span></td><td>8,900원</td></tr><tr><td>풀드포크샌드위치<span class="desc">샐러리아 특제소스로 버무린 풀드포크와, 따끈따끈 계란 후라이가 들어간 샌드위치</span></td><td>9,500원</td></tr><tr><td>훈제연어리코타샌드위치<span class="desc">훈연가득 훈제연어, 깔끔하고 고소한 특제 리코타치즈가 가득한 샌드위치</span></td><td>10,500원</td></tr><tr><td>생연어리코타샌드위치<span class="desc">통통하고 신선한 생연어, 샐러리아 특제 양파소스가 가득 들어간 샌드위치</span></td><td>12,500원</td></tr></table>
-<h4>포케</h4><table><tr><td>수비드우삼겹포케<span class="desc">꼬들꼬들 보들보들 우삼겹을 수북히. 샐러리아만의 기술과 엄선된 수비드우삼겹포케</span></td><td>14,500원</td></tr><tr><td>부채살포케<span class="desc">특제 양념을 가미한 부채살 스테이크. 필수 아미노산 8종을 담은 부채살포케</span></td><td>15,900원</td></tr><tr><td>아보카도훈제연어포케<span class="desc">싱싱한 연어와 아보카도 한가득. 부드럽고 고소한 아보카도훈제연어포케</span></td><td>15,900원</td></tr><tr><td>생연어포케50g<span class="desc">싱싱 그 자체 통통한 생연어 가득. 오메가3가 풍부한 생연어포케</span></td><td>13,900원</td></tr></table>
-<h4>커리 덮밥</h4><table><tr><td>스팀 닭가슴살 커리 덮밥<span class="desc">깔끔하면서도 만족스러운 한 끼로, 든든하게 즐기고 싶은 날 딱 맞는 닭가슴살 커리 덮밥</span></td><td>9,400원</td></tr><tr><td>스팀 매콤 닭가슴살 커리 덮밥<span class="desc">깔끔하면서도 만족스러운 한 끼로, 든든하게 즐기고 싶은 날 딱 맞는 매콤 닭가슴살 커리 덮밥</span></td><td>9,400원</td></tr><tr><td>수비드 닭다리살 커리 덮밥<span class="desc">육즙 가득한 닭다리살의 풍미와 커리의 깊은 맛을 동시에 즐길 수 있는 닭다리살 커리 덮밥</span></td><td>9,900원</td></tr><tr><td>수비드 매콤 닭다리살 커리 덮밥<span class="desc">육즙 가득한 닭다리살의 풍미와 커리의 깊은 맛을 동시에 즐길 수 있는 매콤 닭다리살 커리 덮밥</span></td><td>9,900원</td></tr><tr><td>소불고기 커리 덮밥<span class="desc">달짝지근한 간장 베이스로 볶아낸 소불고기에 진한 커리 소스를 더한 소불고기 커리 덮밥</span></td><td>11,400원</td></tr><tr><td>수비드 우삼겹 커리 덮밥<span class="desc">얇고 부드러운 우삼겹에 진한 커리 소스가 어우러져, 한입마다 고소한 우삼겹 커리 덮밥</span></td><td>11,900원</td></tr><tr><td>수비드 통삼겹 커리 덮밥<span class="desc">든든하게 고단백 한 끼를 즐기고 싶을 때 제격인 두툼하게 구운 통삼겹 커리</span></td><td>11,900원</td></tr><tr><td>수비드 풀드포크 커리 덮밥<span class="desc">결결이 찢어진 돼지고기의 부드러운 식감과 은은한 풍미에 커리 소스가 어우러진 풀드포크 커리 덮밥</span></td><td>11,900원</td></tr></table>
-<h4>단백질 도시락</h4><table><tr><td>스팀 닭가슴살 단백질 도시락<span class="desc">식단이 필요한 날에도 부담 없이 즐길 수 있는 닭가슴살 단백질 도시락</span></td><td>8,400원</td></tr><tr><td>스팀 매콤 닭가슴살 단백질 도시락<span class="desc">단백질은 챙기고 맛도 포기할 수 없는 매콤닭가슴살 단백질 도시락</span></td><td>8,400원</td></tr><tr><td>수비드 닭다리살 단백질 도시락<span class="desc">육즙 가득한 닭다리살, 든든한 한 끼가 필요한 날 잘 어울리는 닭다리살 단백질 도시락</span></td><td>8,900원</td></tr><tr><td>수비드 매콤 닭다리살 단백질 도시락<span class="desc">육즙 가득한 닭다리살, 든든한 한 끼가 필요한 날 잘 어울리는 매콤 닭다리살 단백질 도시락</span></td><td>8,900원</td></tr><tr><td>훈제오리 단백질 도시락<span class="desc">훈연 향 가득한 훈제오리가 듬뿍, 고소하고 쫄깃하게 즐길 수 있는 훈제오리 단백질 도시락</span></td><td>9,000원</td></tr><tr><td>목살 단백질 도시락<span class="desc">고소한 풍미를 살린 목살, 단백질과 만족감을 동시에 챙길 수 있는 목살 단백질 도시락</span></td><td>9,400원</td></tr><tr><td>소불고기 단백질 도시락<span class="desc">달짝지근한 간장 베이스 매일 먹어도 질리지 않는 클래식한 소불고기 단백질 도시락</span></td><td>10,400원</td></tr><tr><td>수비드 통삼겹 단백질 도시락<span class="desc">두툼하게 구운 통삼겹, 고단백 한 끼를 제대로 즐기고 싶을 때 좋은 통삼겹 단백질 도시락</span></td><td>11,000원</td></tr><tr><td>수비드 우삼겹 단백질 도시락<span class="desc">얇고 부드러운 우삼겹, 가볍지만 만족도 높은 식사를 원할 때 좋은 우삼겹 단백질 도시락</span></td><td>11,000원</td></tr><tr><td>수비드 풀드포크 단백질 도시락<span class="desc">결결이 찢은 돼지고기의 부드러운 식감과 은은한 풍미가 어우러진 풀드포크 단백질 도시락</span></td><td>11,000원</td></tr><tr><td>부채살 단백질 도시락<span class="desc">저지방 고단백으로 깔끔하게 즐기기 좋은 부채살 단백질 도시락</span></td><td>12,400원</td></tr></table>
+<table>
+<tr><td colspan="2"><h4>샐러드</h4></td></tr>
+<tr><td>풀드포크 타코샐러드<span class="desc">부드러운 풀드포크와 과카몰리, 피코데가요를 풍성하게 즐기는 타코 샐러드</span></td><td>12,900원</td></tr>
+<tr><td>스파이시 쉬림프 타코샐러드<span class="desc">탱글하고 매콤한 쉬림프에 과카몰리와 피코데가요를 곁들인 타코 샐러드</span></td><td>12,900원</td></tr>
+<tr><td>풀드치킨 타코샐러드<span class="desc">담백한 풀드치킨에 과카몰리와 피코데가요를 풍성하게 곁들인 타코 샐러드</span></td><td>12,500원</td></tr>
+<tr><td>치킨크랜베리 샐러드<span class="desc">부드러운 닭가슴살에 크랜베리와 호두, 신선한 채소를 더한 든든한 한 끼</span></td><td>8,900원</td></tr>
+<tr><td>게살와사비샐러드<span class="desc">톡쏘는 와사비와 꼬들꼬들 싱싱한 게살의 조화, 가볍고 깔끔한 한끼를 책임질 게살와사비샐러드</span></td><td>8,500원</td></tr>
+<tr><td>단호박샐러드<span class="desc">달콤한 단호박 한가득. 기분 좋아지는 달콤달콤 단호박, 가볍고 깔끔한 한끼 단호박샐러드</span></td><td>8,500원</td></tr>
+<tr><td>스팀닭가슴살샐러드<span class="desc">단백질 빵빵 다이어트에 정석 닭가슴살 한가득, 닭가슴살 샐러드</span></td><td>8,900원</td></tr>
+<tr><td>매콤닭가슴살샐러드<span class="desc">단백질 빵빵 다이어트에 정석 매콤 닭가슴살 한가득, 매콤 닭가슴살 샐러드</span></td><td>8,900원</td></tr>
+<tr><td>리코타치즈샐러드<span class="desc">샐러리아의 특제 리코타치즈. 깔끔하고 고소한 리코타치즈 샐러드</span></td><td>8,900원</td></tr>
+<tr><td colspan="2"><h4>샌드위치</h4></td></tr>
+<tr><td>BLT 샌드위치<span class="desc">짭짤한 베이컨에 구운 양파와 치즈, 신선한 채소가 어우러진 풍성한 한 끼</span></td><td>6,500원</td></tr>
+<tr><td>치킨 크랜베리 샌드위치<span class="desc">부드러운 닭가슴살에 크랜베리와 호두, 리코타치즈와 신선한 채소를 더한 샌드위치</span></td><td>6,900원</td></tr>
+<tr><td>온리에그마요샌드위치<span class="desc">단백질폭탄 샐러리아 만의 특제 소스로 만든 에그마요듬뿍 샌드위치</span></td><td>5,900원</td></tr>
+<tr><td>온리리코타샌드위치<span class="desc">리코타치즈가 듬뿍 들어간 샌드위치</span></td><td>6,900원</td></tr>
+<tr><td>햄치즈샌드위치<span class="desc">짭쪼름한 햄, 깊은풍미의 체다치즈, 신선한 토마토와 양상추를 곁들인 샌드위치</span></td><td>6,900원</td></tr>
+<tr><td>햄치즈에그샌드위치<span class="desc">고소한 에그마요, 짭쪼롬한 햄, 풍미 깊은 체다치즈의 완벽 밸런스 샌드위치</span></td><td>7,900원</td></tr>
+<tr><td>게살와사비마요샌드위치<span class="desc">톡쏘는 특제 와사비소스와 꼬들꼬들 게살 가득한 샌드위치</span></td><td>7,500원</td></tr>
+<tr><td>단호박샌드위치<span class="desc">달콤한 단호박과, 풍미가득 체다치즈의 단짠단짠 콜라보 단호박 가득 샌드위치</span></td><td>7,500원</td></tr>
+<tr><td>매콤닭가슴살샌드위치<span class="desc">샐러리아만의 특제 매콤 닭가슴살 샌드위치</span></td><td>7,900원</td></tr>
+<tr><td>단호박닭가슴살샌드위치<span class="desc">달콤한 단호박과, 담백한 스팀닭가슴살 가득 샌드위치</span></td><td>8,900원</td></tr>
+<tr><td>리코타크랜베리샌드위치<span class="desc">고소하고 깔끔한 특제 리코타치즈 가득 샌드위치</span></td><td>8,900원</td></tr>
+<tr><td>아보카도샌드위치<span class="desc">고소한 아보카도 풍미 가득 샌드위치</span></td><td>8,900원</td></tr>
+<tr><td>치킨텐더샌드위치<span class="desc">열풍으로 바로 구운 치킨텐더 가득 샌드위치</span></td><td>8,900원</td></tr>
+<tr><td>소불고기샌드위치<span class="desc">단짠단짠 소불고기 가득 샌드위치</span></td><td>9,500원</td></tr>
+<tr><td>통통쉬림프듬뿍샌드위치<span class="desc">특제 칠리소스에 버무린 통통한 새우 가득 샌드위치</span></td><td>8,900원</td></tr>
+<tr><td>풀드포크샌드위치<span class="desc">샐러리아 특제소스로 버무린 풀드포크와, 따끈따끈 계란 후라이가 들어간 샌드위치</span></td><td>9,500원</td></tr>
+<tr><td>훈제연어리코타샌드위치<span class="desc">훈연가득 훈제연어, 깔끔하고 고소한 특제 리코타치즈가 가득한 샌드위치</span></td><td>10,500원</td></tr>
+<tr><td>생연어리코타샌드위치<span class="desc">통통하고 신선한 생연어, 샐러리아 특제 양파소스가 가득 들어간 샌드위치</span></td><td>12,500원</td></tr>
+<tr><td colspan="2"><h4>포케</h4></td></tr>
+<tr><td>수비드우삼겹포케<span class="desc">꼬들꼬들 보들보들 우삼겹을 수북히. 샐러리아만의 기술과 엄선된 수비드우삼겹포케</span></td><td>14,500원</td></tr>
+<tr><td>부채살포케<span class="desc">특제 양념을 가미한 부채살 스테이크. 필수 아미노산 8종을 담은 부채살포케</span></td><td>15,900원</td></tr>
+<tr><td>아보카도훈제연어포케<span class="desc">싱싱한 연어와 아보카도 한가득. 부드럽고 고소한 아보카도훈제연어포케</span></td><td>15,900원</td></tr>
+<tr><td>생연어포케50g<span class="desc">싱싱 그 자체 통통한 생연어 가득. 오메가3가 풍부한 생연어포케</span></td><td>13,900원</td></tr>
+<tr><td colspan="2"><h4>커리 덮밥</h4></td></tr>
+<tr><td>스팀 닭가슴살 커리 덮밥<span class="desc">깔끔하면서도 만족스러운 한 끼로, 든든하게 즐기고 싶은 날 딱 맞는 닭가슴살 커리 덮밥</span></td><td>9,400원</td></tr>
+<tr><td>스팀 매콤 닭가슴살 커리 덮밥<span class="desc">깔끔하면서도 만족스러운 한 끼로, 든든하게 즐기고 싶은 날 딱 맞는 매콤 닭가슴살 커리 덮밥</span></td><td>9,400원</td></tr>
+<tr><td>수비드 닭다리살 커리 덮밥<span class="desc">육즙 가득한 닭다리살의 풍미와 커리의 깊은 맛을 동시에 즐길 수 있는 닭다리살 커리 덮밥</span></td><td>9,900원</td></tr>
+<tr><td>수비드 매콤 닭다리살 커리 덮밥<span class="desc">육즙 가득한 닭다리살의 풍미와 커리의 깊은 맛을 동시에 즐길 수 있는 매콤 닭다리살 커리 덮밥</span></td><td>9,900원</td></tr>
+<tr><td>소불고기 커리 덮밥<span class="desc">달짝지근한 간장 베이스로 볶아낸 소불고기에 진한 커리 소스를 더한 소불고기 커리 덮밥</span></td><td>11,400원</td></tr>
+<tr><td>수비드 우삼겹 커리 덮밥<span class="desc">얇고 부드러운 우삼겹에 진한 커리 소스가 어우러져, 한입마다 고소한 우삼겹 커리 덮밥</span></td><td>11,900원</td></tr>
+<tr><td>수비드 통삼겹 커리 덮밥<span class="desc">든든하게 고단백 한 끼를 즐기고 싶을 때 제격인 두툼하게 구운 통삼겹 커리</span></td><td>11,900원</td></tr>
+<tr><td>수비드 풀드포크 커리 덮밥<span class="desc">결결이 찢어진 돼지고기의 부드러운 식감과 은은한 풍미에 커리 소스가 어우러진 풀드포크 커리 덮밥</span></td><td>11,900원</td></tr>
+<tr><td colspan="2"><h4>단백질 도시락</h4></td></tr>
+<tr><td>스팀 닭가슴살 단백질 도시락<span class="desc">식단이 필요한 날에도 부담 없이 즐길 수 있는 닭가슴살 단백질 도시락</span></td><td>8,400원</td></tr>
+<tr><td>스팀 매콤 닭가슴살 단백질 도시락<span class="desc">단백질은 챙기고 맛도 포기할 수 없는 매콤닭가슴살 단백질 도시락</span></td><td>8,400원</td></tr>
+<tr><td>수비드 닭다리살 단백질 도시락<span class="desc">육즙 가득한 닭다리살, 든든한 한 끼가 필요한 날 잘 어울리는 닭다리살 단백질 도시락</span></td><td>8,900원</td></tr>
+<tr><td>수비드 매콤 닭다리살 단백질 도시락<span class="desc">육즙 가득한 닭다리살, 든든한 한 끼가 필요한 날 잘 어울리는 매콤 닭다리살 단백질 도시락</span></td><td>8,900원</td></tr>
+<tr><td>훈제오리 단백질 도시락<span class="desc">훈연 향 가득한 훈제오리가 듬뿍, 고소하고 쫄깃하게 즐길 수 있는 훈제오리 단백질 도시락</span></td><td>9,000원</td></tr>
+<tr><td>목살 단백질 도시락<span class="desc">고소한 풍미를 살린 목살, 단백질과 만족감을 동시에 챙길 수 있는 목살 단백질 도시락</span></td><td>9,400원</td></tr>
+<tr><td>소불고기 단백질 도시락<span class="desc">달짝지근한 간장 베이스 매일 먹어도 질리지 않는 클래식한 소불고기 단백질 도시락</span></td><td>10,400원</td></tr>
+<tr><td>수비드 통삼겹 단백질 도시락<span class="desc">두툼하게 구운 통삼겹, 고단백 한 끼를 제대로 즐기고 싶을 때 좋은 통삼겹 단백질 도시락</span></td><td>11,000원</td></tr>
+<tr><td>수비드 우삼겹 단백질 도시락<span class="desc">얇고 부드러운 우삼겹, 가볍지만 만족도 높은 식사를 원할 때 좋은 우삼겹 단백질 도시락</span></td><td>11,000원</td></tr>
+<tr><td>수비드 풀드포크 단백질 도시락<span class="desc">결결이 찢은 돼지고기의 부드러운 식감과 은은한 풍미가 어우러진 풀드포크 단백질 도시락</span></td><td>11,000원</td></tr>
+<tr><td>부채살 단백질 도시락<span class="desc">저지방 고단백으로 깔끔하게 즐기기 좋은 부채살 단백질 도시락</span></td><td>12,400원</td></tr>
+</table>
 </section>
 
 <section id="pay">
@@ -122,7 +232,13 @@ a{color:var(--g)}
 
 </div>
 <footer><div class="wrap">
-© 프렌즈 스크린 오리점&amp;샐러리아 죽전점 · 전자결제 서비스는 토스페이먼츠를 통해 제공됩니다.
+<b>프렌즈 스크린 오리점&amp;샐러리아 죽전점</b><br>
+대표자 장대일 · 사업자등록번호 309-22-02528<br>
+통신판매업 신고번호 <span class="need">[신고 진행 중 — 발급되면 번호 입력]</span><br>
+사업장 주소 경기도 용인시 수지구 용구대로 2793, 지하1층 B03호 (죽전동, LH 청년나래家)<br>
+전화 <a href="tel:0315480933">031-548-0933</a> · 이메일 <a href="mailto:minamdale007@gmail.com">minamdale007@gmail.com</a><br>
+운영 시간 오전 10시 ~ 오후 10시<br>
+<a href="#refund">취소·환불 정책</a> · <a href="order/">메뉴 주문 화면</a> · 전자결제 서비스는 토스페이먼츠를 통해 제공됩니다.
 </div></footer>
 </body>
 </html>

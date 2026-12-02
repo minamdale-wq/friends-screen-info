@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>결제 실패</title>
+<style>body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;background:#f6f8f7;color:#1c2420;line-height:1.6}.w{max-width:560px;margin:0 auto;padding:30px 16px}.c{background:#fff;border:1px solid #dfe6e2;border-radius:14px;padding:22px}h1{font-size:20px;margin:0 0 10px;color:#c0392b}a.b{display:block;text-align:center;background:#1f6f4a;color:#fff;border-radius:12px;padding:13px;font-weight:700;text-decoration:none;margin-top:14px}</style></head>
+<body><div class="w"><div class="c"><h1>결제가 완료되지 않았습니다</h1>
+<p id="m">결제창이 닫혔거나 오류가 발생했습니다.</p><p style="color:#5d6a63;font-size:13px" id="k"></p>
+<a class="b" href="./#checkout">다시 결제하기</a></div></div>
+<script>
+const q=new URLSearchParams(location.search);
+if(q.get('message'))document.getElementById('m').textContent=q.get('message');
+if(q.get('code'))document.getElementById('k').textContent='오류 코드: '+q.get('code');
+</script></body></html>
